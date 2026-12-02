@@ -1,0 +1,4 @@
+dist/
+review_v2_screenshots/
+.DS_Store
+*.log

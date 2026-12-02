@@ -1,0 +1,265 @@
+{
+  "pi": {
+    "name": "Quansan Yang, Ph.D.",
+    "photo": "assets/images/team-quansan-yang.jpg",
+    "appointments": [
+      "Assistant Professor of Materials Science & Engineering",
+      "Washington Research Foundation - Ronald S. Howell Distinguished Faculty Fellow",
+      "Faculty Member, Institute for Nano-Engineered Systems (NanoES) & Molecular Engineering and Sciences Institute (MolES)",
+      "University of Washington"
+    ],
+    "training": [
+      "Postdoc, McGovern Institute for Brain Research with Drs. Edward S. Boyden and Peter T. C. So, MIT",
+      "Ph.D., Theoretical and Applied Mechanics with Dr. John A. Rogers, Northwestern University",
+      "B.Eng., Tsien Class, Tsinghua University"
+    ],
+    "honors": [
+      "UW MSE Junior Class Faculty of the Year (2026)",
+      "Fierce Electronics 40 Under 40 (2025)",
+      "MIT Technology Review Innovators Under 35 - Global List (2023)",
+      "Forbes 30 Under 30 in Science - North America (2023)"
+    ],
+    "email": "quansany@uw.edu"
+  },
+  "groups": [
+    {
+      "id": "postdocs",
+      "title": "Postdoctoral Researchers",
+      "shortLabel": "Postdocs",
+      "cols": 3,
+      "members": [
+        {
+          "name": "Dongmin Shi, Ph.D.",
+          "role": "Moore Foundation Postdoctoral Fellow",
+          "startYear": "2026",
+          "status": "active",
+          "photo": "assets/images/team-dongmin-shi.jpg",
+          "photoPosition": "64% 20%",
+          "education": [
+            "Ph.D., Individualized Interdisciplinary Program, The Hong Kong University of Science and Technology",
+            "M.Phil., Department of Chemistry, The Hong Kong University of Science and Technology"
+          ],
+          "outside": "Eating, reading and sleeping, occasionally pretending to exercise."
+        },
+        {
+          "name": "Yuxuan Guo, Ph.D.",
+          "role": "Postdoctoral Researcher",
+          "startYear": "2026",
+          "status": "active",
+          "photo": "assets/images/team-yuxuan-guo.jpg",
+          "photoPosition": "50% 18%",
+          "education": [
+            "Ph.D., Materials Science and Engineering, University of California, Los Angeles",
+            "M.S., Materials Science and Engineering, University of Pennsylvania",
+            "B.S., Nanoengineering, University of California, San Diego"
+          ],
+          "outside": "Hiking, gym, video games."
+        },
+        {
+          "name": "Fan Li, Ph.D.",
+          "role": "Incoming Postdoctoral Researcher",
+          "startYear": "2027",
+          "status": "incoming",
+          "photo": null,
+          "initials": "FL",
+          "education": [
+            "Ph.D., ETH Zurich"
+          ],
+          "outside": ""
+        }
+      ]
+    },
+    {
+      "id": "phd-visiting",
+      "title": "Ph.D. & Visiting Graduate Researchers",
+      "shortLabel": "Ph.D. & Visiting",
+      "cols": 4,
+      "members": [
+        {
+          "name": "Xunqi Zhang",
+          "role": "Ph.D. Student (MSE)",
+          "startYear": "2025",
+          "status": "active",
+          "photo": "assets/images/team-xunqi-zhang.jpg",
+          "photoPosition": "50% 18%",
+          "whiteBg": true,
+          "education": [
+            "M.S., Pharmacy, Zhejiang University",
+            "B.S., Pharmaceutics, Zhejiang University"
+          ],
+          "outside": "Badminton and table tennis, exercise is energizing. Also, rogue-like card games, such as Slay the Spire."
+        },
+        {
+          "name": "Daniel Mendoza",
+          "role": "Ph.D. Student (MolES)",
+          "startYear": "2025",
+          "status": "active",
+          "photo": "assets/images/team-daniel-mendoza.jpg",
+          "photoPosition": "50% 20%",
+          "education": [
+            "B.S., Molecular, Cellular, and Developmental Biology, Yale University"
+          ],
+          "outside": "Aquariums and aquascaping, you can find me volunteering at the Seattle Aquarium! Reading, playing games and collecting hats relax me, and I feel energized dancing."
+        },
+        {
+          "name": "Jiaxing Shen",
+          "role": "Ph.D. Student (MSE)",
+          "startYear": "2026",
+          "status": "active",
+          "photo": "assets/images/team-jiaxing-shen.jpg",
+          "photoPosition": "50% 22%",
+          "education": [
+            "B.S., Mathematics and Physics & B.E., Materials Science and Engineering, Tsinghua University"
+          ],
+          "outside": "I enjoy pop music, movies, and exploring good food. I also work out regularly - mostly so I can eat as much as I want without gaining weight!"
+        },
+        {
+          "name": "Sungeun Kim",
+          "role": "Visiting Ph.D. Student (Korea University)",
+          "startYear": "2026",
+          "status": "active",
+          "photo": "assets/images/team-sungeun-kim.jpg",
+          "photoPosition": "50% 16%",
+          "whiteBg": true,
+          "education": [
+            "M.S., Biomedical Engineering, Korea University",
+            "B.S., Biomedical Engineering, Korea University"
+          ],
+          "outside": "I enjoy traveling, exploring new places, and trying different foods."
+        }
+      ]
+    },
+    {
+      "id": "masters",
+      "title": "Master's Students",
+      "shortLabel": "Master's",
+      "cols": 2,
+      "members": [
+        {
+          "name": "Yujin (Daniel) Liu",
+          "role": "Master's Student (MSE)",
+          "startYear": "2025",
+          "status": "active",
+          "photo": "assets/images/team-daniel-liu.jpg",
+          "photoPosition": "50% 14%",
+          "whiteBg": true,
+          "education": [
+            "B.S., Materials Science and Engineering, Imperial College London"
+          ],
+          "outside": "Playing video games, going to the gym, and loving all sports."
+        },
+        {
+          "name": "Joshua King Kibue",
+          "role": "Master's Student (MSE)",
+          "startYear": "2025",
+          "status": "active",
+          "photo": null,
+          "initials": "JK",
+          "education": [
+            "Materials Science & Engineering, University of Washington"
+          ],
+          "outside": ""
+        }
+      ]
+    },
+    {
+      "id": "undergraduates",
+      "title": "Undergraduate Researchers",
+      "shortLabel": "Undergraduates",
+      "cols": 4,
+      "members": [
+        {
+          "name": "Erika Lee",
+          "role": "Undergraduate Student",
+          "startYear": "2025",
+          "status": "active",
+          "photo": "assets/images/team-erika-lee.jpg",
+          "photoPosition": "50% 20%",
+          "education": [
+            "B.S. Student, Materials Science & Engineering, University of Washington"
+          ],
+          "outside": "I enjoy reading, creative writing, making art, playing mobile video games, and swimming."
+        },
+        {
+          "name": "Manush Tony Raj James Sundararajan",
+          "role": "Undergraduate Student",
+          "startYear": "2025",
+          "status": "active",
+          "photo": null,
+          "initials": "MT",
+          "education": [
+            "B.S. Student, Materials Science & Engineering, University of Washington"
+          ],
+          "outside": ""
+        },
+        {
+          "name": "Jennifer Pupo Oro",
+          "role": "Undergraduate Student",
+          "startYear": "2025",
+          "status": "active",
+          "photo": "assets/images/team-jennifer-pupo-oro.jpg",
+          "photoPosition": "50% 34%",
+          "education": [
+            "B.S. Student, Microbiology, University of Washington"
+          ],
+          "outside": "I love playing video games and watching movies with great stories and escaping into them."
+        },
+        {
+          "name": "Karthikeya Kusuma",
+          "role": "Undergraduate Student",
+          "startYear": "2026",
+          "status": "active",
+          "photo": "assets/images/team-karthikeya-kusuma.jpg",
+          "photoPosition": "50% 18%",
+          "education": [
+            "B.S. Student, Biochemistry and Public-Global Health, University of Washington"
+          ],
+          "outside": "I enjoy snowboarding, reading, and hiking."
+        },
+        {
+          "name": "Jimmy Huang",
+          "role": "Undergraduate Student",
+          "startYear": "2026",
+          "status": "active",
+          "photo": null,
+          "initials": "JH",
+          "education": [
+            "B.S. Student, Materials Science & Engineering, University of Washington"
+          ],
+          "outside": ""
+        },
+        {
+          "name": "Charles Schuelke",
+          "role": "Undergraduate Student",
+          "startYear": "2026",
+          "status": "active",
+          "photo": null,
+          "initials": "CS",
+          "education": [
+            "B.S. Student, Materials Science & Engineering, University of Washington"
+          ],
+          "outside": ""
+        },
+        {
+          "name": "Yuxuan (Jason) Chen",
+          "role": "Undergraduate Student",
+          "startYear": "2026",
+          "status": "active",
+          "photo": null,
+          "initials": "YC",
+          "education": [
+            "Undergraduate Student, University of Washington"
+          ],
+          "outside": ""
+        }
+      ]
+    }
+  ],
+  "alumni": [
+    {
+      "name": "Michel Bernardo",
+      "degree": "M.S. in Materials Science & Engineering",
+      "years": "2025-2026"
+    }
+  ]
+}

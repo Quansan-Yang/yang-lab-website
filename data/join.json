@@ -1,0 +1,54 @@
+{
+  "headline": "Join the Yang Lab",
+  "intro": "Great research starts with genuine curiosity about fundamental scientific questions. A central mission of the Yang Lab is to educate and mentor students and postdoctoral researchers so they grow into independent leaders in their own fields.",
+  "tracks": [
+    {
+      "id": "phd",
+      "title": "Ph.D. Students (Fall 2027)",
+      "status": "Recruiting 1-2 students",
+      "summary": "We plan to recruit one to two Ph.D. students for Fall 2027. Prospective students should apply directly through the UW Materials Science & Engineering (MSE) or Molecular Engineering & Sciences (MolES) Ph.D. programs and mention The Yang Lab in their statement of purpose.",
+      "details": "You are also welcome to email Prof. Yang with your CV prior to applying. Interviews are typically arranged after program application deadlines once submitted files have been reviewed.",
+      "links": [
+        {
+          "label": "UW MSE Ph.D. Admissions",
+          "href": "https://mse.washington.edu/admission/phd"
+        },
+        {
+          "label": "UW MolES Ph.D. Admissions",
+          "href": "https://www.moles.washington.edu/landing/phd/"
+        }
+      ]
+    },
+    {
+      "id": "postdocs",
+      "title": "Postdoctoral Researchers",
+      "status": "Inquiries welcome",
+      "summary": "We welcome inquiries from postdoctoral candidates with strong training in materials science, chemistry, electrical or mechanical engineering, physics, or bioengineering.",
+      "details": "Please send your CV, a concise summary of your past research and future interests, and contact information for references to Prof. Yang.",
+      "links": [
+        {
+          "label": "Email Prof. Yang",
+          "href": "mailto:quansany@uw.edu?subject=Postdoctoral%20Inquiry%20-%20The%20Yang%20Lab"
+        }
+      ]
+    },
+    {
+      "id": "uw-students",
+      "title": "UW Undergraduates, Master's & Visiting Students",
+      "status": "Rolling opportunities",
+      "summary": "We welcome curious UW undergraduate students, master's students, and visiting scholars seeking hands-on research training alongside graduate and postdoctoral mentors.",
+      "details": "Please email your CV and a brief note describing what draws you to research and which of our published papers caught your interest.",
+      "links": [
+        {
+          "label": "Send inquiry to quansany@uw.edu",
+          "href": "mailto:quansany@uw.edu?subject=Student%20Research%20Inquiry%20-%20The%20Yang%20Lab"
+        }
+      ]
+    }
+  ],
+  "applicationNote": "For inquiries not handled through formal UW graduate admissions, email Prof. Yang with your CV and a concise cover letter.",
+  "teachingHighlight": {
+    "title": "Mentoring & Teaching at UW",
+    "text": "Every member works closely with Prof. Yang through weekly 1-on-1 discussions and group meetings focused on first-principles reasoning, careful experimental characterization, and clear scientific writing. Prof. Yang teaches in UW Materials Science & Engineering and was voted Faculty of the Year by the MSE junior class in 2026."
+  }
+}

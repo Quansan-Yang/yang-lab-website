@@ -1,0 +1,485 @@
+[
+  {
+    "number": 37,
+    "authors": "Q. Yang*, G. Yang*, T. Nambara, H. Kusaka, Y. Kunai, A. C. Matlock, C. Swain, B. Pryor, Y. Salamin, D. Oran, H. Kariyawasam, R. Hettiarachchi, D. Wadduwage, M. Soljačić, P. T. C. So, E. S. Boyden",
+    "title": "Isotropic shrinkage of patterned vacancies enables three-dimensional nanoprecise metastructures for visible light applications",
+    "venue": "Nature Photonics",
+    "year": 2026,
+    "url": "https://www.nature.com/articles/s41566-026-01896-1",
+    "doi": "10.1038/s41566-026-01896-1",
+    "firstOrCoFirst": true,
+    "topic": "Photonics & Nanofabrication",
+    "press": [],
+    "publicationType": "journal"
+  },
+  {
+    "number": 36,
+    "authors": "Y. Salamin, G. Yang, B. Mills, A. G. Fonseca, C. Roques-Carmes, Q. Yang, J. Beroz, S. E. Kooi, M. d. M. Comella, K. Mak, S. Vaidya, D. Oran, C. Swain, Y. Sun, S. Maayani, J. Sloan, A. A. E. Elawad, J. J. Lopez, E. S. Boyden, M. Soljačić",
+    "title": "Three-dimensional nanophotonics with spatially modulated optical properties",
+    "venue": "Light: Science & Applications",
+    "year": 2026,
+    "url": "https://www.nature.com/articles/s41377-025-02166-5",
+    "doi": "10.1038/s41377-025-02166-5",
+    "firstOrCoFirst": false,
+    "topic": "Photonics & Nanofabrication",
+    "publicationType": "journal"
+  },
+  {
+    "number": 35,
+    "authors": "Z. Hu, H. Guo, D. An, M. Wu, A. Kaura, H. Oh, Y. Wang, M. Zhao, S. Li, Q. Yang, X. Ji, S. Li, B. Wang, D. Yoo, P. Tran, N. Ghoreishi-Haack, Y. Kozorovitskiy, Y. Huang, R. Li, J. A. Rogers",
+    "title": "Bioresorbable multilayer organic-inorganic films for bioelectronic systems",
+    "venue": "Advanced Materials",
+    "year": 2024,
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/adma.202309421",
+    "doi": "10.1002/adma.202309421",
+    "firstOrCoFirst": false,
+    "topic": "Bioresorbable Systems",
+    "publicationType": "journal"
+  },
+  {
+    "number": 34,
+    "authors": "Z. Hu, J. Zhao, H. Guo, R. Li, M. Wu, J. Shen, Y. Wang, Z. Qiao, Y. Xu, G. Haugstad, D. An, Z. Xie, I. Kandela, K. R. Nandoliya, Y. Chen, Y. Yu, Q. Yuan, J. Hou, Y. Deng, A. H. AlDubayan, Q. Yang, L. Zeng, D. Lu, J. Koo, W. Bai, E. Song, S. Yao, C. Wolverton, Y. Huang, J. A. Rogers",
+    "title": "Ultrathin, transferred layers of silicon oxynitrides as tunable biofluid barriers for bioresorbable electronic systems",
+    "venue": "Advanced Materials",
+    "year": 2024,
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/adma.202307782",
+    "doi": "10.1002/adma.202307782",
+    "firstOrCoFirst": false,
+    "topic": "Bioresorbable Systems",
+    "publicationType": "journal"
+  },
+  {
+    "number": 33,
+    "authors": "H. Kariyawasam, R. Hettiarachchi, Q. Yang, A. Matlock, T. Nambara, H. Kusaka, Y. Kunai, P. T. So, E. S. Boyden, D. Wadduwage",
+    "title": "QuATON: Quantization aware training of optical neurons",
+    "venue": "Research Square",
+    "year": 2024,
+    "url": "https://www.researchsquare.com/article/rs-4076842/v1",
+    "doi": "10.21203/rs.3.rs-4076842/v1",
+    "firstOrCoFirst": false,
+    "topic": "Photonics & Nanofabrication",
+    "publicationType": "preprint"
+  },
+  {
+    "number": 32,
+    "authors": "S. M. McDonald, Q. Yang, Y.-H. Hsu, S. P. Nikam, Z. Hu, Z. Wang, D. Asheghali, T. Yen, A. V. Dobrynin, J. A. Rogers, M. L. Becker",
+    "title": "Resorbable barrier polymers for flexible bioelectronics",
+    "venue": "Nature Communications",
+    "year": 2023,
+    "url": "https://www.nature.com/articles/s41467-023-42775-5",
+    "doi": "10.1038/s41467-023-42775-5",
+    "firstOrCoFirst": false,
+    "topic": "Bioresorbable Systems",
+    "publicationType": "journal"
+  },
+  {
+    "number": 31,
+    "authors": "H. Ryu, X. Wang, Z. Xie, J. Kim, Y. Liu, W. Bai, Z. Song, J. W. Song, Z. Zhao, J. Kim, Q. Yang, J. J. Xie, R. Keate, H. Wang, Y. Huang, I. R. Efimov, G. A. Ameer, J. A. Rogers",
+    "title": "Materials and design approaches for a fully bioresorbable, electrically conductive and mechanically compliant cardiac patch technology",
+    "venue": "Advanced Science",
+    "year": 2023,
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/advs.202303429",
+    "doi": "10.1002/advs.202303429",
+    "firstOrCoFirst": false,
+    "topic": "Bioresorbable Systems",
+    "publicationType": "journal"
+  },
+  {
+    "number": 30,
+    "authors": "H. Kariyawasam, R. Hettiarachchi, Q. Yang, U. Haputhanthri, K. Herath, C. Edussooriya, E. Boyden, P. So, D. Wadduwage",
+    "title": "Towards fabricating visible-wavelength D2NNs through multi-level quantization for quantitative phase imaging",
+    "venue": "Quantitative Phase Imaging IX",
+    "year": 2023,
+    "url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/PC12389/PC123890C/Towards-fabricating-visible-wavelength-D2NNs-through-multi-level-quantization-for/10.1117/12.2651937.short",
+    "doi": "10.1117/12.2651937",
+    "firstOrCoFirst": false,
+    "topic": "Photonics & Nanofabrication",
+    "publicationType": "conference"
+  },
+  {
+    "number": 29,
+    "authors": "D. Lu, W. Moritz, H. M. Arafa, Q. Yang, L. Jacobson, D. Ostojich, W. Bai, H. Guo, C. Wu, S. Li, S. Li, Y. Huang, Y. Xu, Y. Yan, A. M. Westman, M. R. MacEwan, J. A. Rogers, M. A. Pet",
+    "title": "Intramuscular microvascular flow sensing for flap monitoring in a porcine model of arterial and venous occlusion",
+    "venue": "Journal of Reconstructive Microsurgery",
+    "year": 2023,
+    "url": "https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0042-1755261",
+    "doi": "10.1055/s-0042-1755261",
+    "firstOrCoFirst": false,
+    "topic": "Bioelectronics",
+    "publicationType": "journal"
+  },
+  {
+    "number": 28,
+    "authors": "R. T. Yin, S. W. Chen, K. B. Lee, Y. S. Choi, J. Koo, Q. Yang, M. A. Napolitano, J. Ausra, T. J. Holleran, J. B. Lapiano, E. A. Waters, A. Brikha, G. Kowalik, A. N. Miniovich, H. S. Knight, B. A. Russo, A. Kiss, A. Murillo-Berlioz, T. Efimova, C. R. Haney, P. Gutruf, J. A. Rogers, G. D. Trachiotis, I. R. Efimov",
+    "title": "Open thoracic surgical implantation of cardiac pacemakers in rats",
+    "venue": "Nature Protocols",
+    "year": 2023,
+    "url": "https://www.nature.com/articles/s41596-022-00770-y",
+    "doi": "10.1038/s41596-022-00770-y",
+    "firstOrCoFirst": false,
+    "topic": "Bioelectronics",
+    "publicationType": "journal"
+  },
+  {
+    "number": 27,
+    "authors": "Q. Yang*, Z. Hu*, M.-H. Seo, Y. Xu, Y. Yan, Y.-H. Hsu, J. Berkovich, K. Lee, T.-L. Liu, S. McDonald, H. Nie, H. Oh, M. Wu, J.-T. Kim, S. A. Miller, Y. Jia, S. Butun, W. Bai, H. Guo, J. Choi, A. Banks, W. Z. Ray, Y. Kozorovitskiy, M. L. Becker, M. A. Pet, M. R. MacEwan, J.-K. Chang, H. Wang, Y. Huang, J. A. Rogers",
+    "title": "High-speed, scanned laser structuring of multi-layered eco/bioresorbable materials for advanced electronic systems",
+    "venue": "Nature Communications",
+    "year": 2022,
+    "url": "https://www.nature.com/articles/s41467-022-34173-0",
+    "doi": "10.1038/s41467-022-34173-0",
+    "firstOrCoFirst": true,
+    "topic": "Bioresorbable Systems",
+    "publicationType": "journal"
+  },
+  {
+    "number": 26,
+    "authors": "Q. Yang, T.-L. Liu, Y. Xue, H. Wang, Y. Xu, B. Emon, M. Wu, C. Rountree, T. Wei, I. Kandela, C. R. Haney, A. Brikha, I. Stepien, J. Hornick, R. A. Sponenburg, C. Cheng, L. Ladehoff, Y. Chen, Z. Hu, C. Wu, M. Han, J. M. Torkelson, Y. Kozorovitskiy, M. T. A. Saif, Y. Huang, J.-K. Chang, J. A. Rogers",
+    "title": "Ecoresorbable and bioresorbable microelectromechanical systems",
+    "venue": "Nature Electronics",
+    "year": 2022,
+    "url": "https://www.nature.com/articles/s41928-022-00791-1",
+    "doi": "10.1038/s41928-022-00791-1",
+    "firstOrCoFirst": true,
+    "topic": "Bioresorbable Systems",
+    "press": [
+      {
+        "label": "Cover Issue",
+        "href": "https://www.nature.com/natelectron/volumes/5/issues/8"
+      },
+      {
+        "label": "Editorial",
+        "href": "https://www.nature.com/articles/s41928-022-00834-7"
+      },
+      {
+        "label": "Research Briefing",
+        "href": "https://www.nature.com/articles/s41928-022-00796-w"
+      },
+      {
+        "label": "TechXplore",
+        "href": "https://techxplore.com/news/2022-08-transient-microelectromechanical-self-dissolve.html"
+      }
+    ],
+    "publicationType": "journal"
+  },
+  {
+    "number": 25,
+    "authors": "J. T. Reeder*, Z. Xie*, Q. Yang*, M.-H. Seo*, Y. Yan, Y. Deng, K. R. Jinkins, S. R. Krishnan, C. Liu, S. McKay, E. Patnaude, A. Johnson, Z. Zhao, M. J. Kim, Y. Xu, I. Huang, R. Avila, C. Felicelli, E. Ray, X. Guo, W. Z. Ray, Y. Huang, M. R. MacEwan, J. A. Rogers",
+    "title": "Soft, bioresorbable coolers for reversible conduction block of peripheral nerves",
+    "venue": "Science",
+    "year": 2022,
+    "url": "https://www.science.org/doi/full/10.1126/science.abl8532",
+    "doi": "10.1126/science.abl8532",
+    "firstOrCoFirst": true,
+    "topic": "Bioresorbable Systems",
+    "press": [
+      {
+        "label": "Science Perspective",
+        "href": "https://www.science.org/doi/10.1126/science.abm8159"
+      },
+      {
+        "label": "Northwestern News",
+        "href": "https://news.northwestern.edu/stories/2022/06/dissolving-implant-relieves-pain-without-drugs/"
+      },
+      {
+        "label": "Science News",
+        "href": "https://www.sciencenews.org/article/nerve-cooler-pain-relief-electronic-implant"
+      }
+    ],
+    "publicationType": "journal"
+  },
+  {
+    "number": 24,
+    "authors": "D. Lu, S. Li, Q. Yang, H. M. Arafa, Y. Xu, Y. Yan, D. Ostojich, W. Bai, H. Guo, C. Wu, S. Li, L. Jacobson, A. M. Westman, M. R. MacEwan, Y. Huang, M. Pet, J. A. Rogers",
+    "title": "Implantable, wireless, self-fixing thermal sensors for continuous measurements of microvascular blood flow in flaps and organ grafts",
+    "venue": "Biosensors and Bioelectronics",
+    "year": 2022,
+    "url": "https://www.sciencedirect.com/science/article/pii/S0956566322001853",
+    "doi": "10.1016/j.bios.2022.114145",
+    "firstOrCoFirst": false,
+    "topic": "Bioelectronics",
+    "publicationType": "journal"
+  },
+  {
+    "number": 23,
+    "authors": "W. R. Moritz, D. Lu, Q. Yang, L. Jacobson, H. M. Arafa, D. Ostojich, W. Bai, H. Guo, C. Wu, S. Li, S. Li, Y. Huang, Y. Xu, Y. Yan, A. M. Westman, M. R. MacEwan, J. A. Rogers, M. A. Pet",
+    "title": "Intramuscular microvascular flow sensing for flap monitoring in a porcine model of arterial and venous occlusion",
+    "venue": "Plastic and Reconstructive Surgery-Global Open",
+    "year": 2022,
+    "url": "https://journals.lww.com/prsgo/fulltext/2022/06001/49__Intramuscular_Microvascular_Flow_Sensing_for.50.aspx",
+    "doi": "",
+    "firstOrCoFirst": false,
+    "topic": "Bioelectronics",
+    "publicationType": "conference"
+  },
+  {
+    "number": 22,
+    "authors": "H. Guo, W. Bai, W. Ouyang, Y. Liu, C. Wu, Y. Xu, Y. Weng, H. Zang, Y. Liu, L. Jacobson, Z. Hu, Y. Wang, H. M. Arafa, Q. Yang, D. Lu, S. Li, L. Zhang, X. Xiao, A. Vázquez-Guardado, J. Ciatti, E. Dempsey, N. Ghoreishi-Haack, E. A. Waters, C. R. Haney, A. M. Westman, M. R. MacEwan, M. A. Pet, J. A. Rogers",
+    "title": "Wireless implantable optical probe for continuous monitoring of oxygen saturation in flaps and organ grafts",
+    "venue": "Nature Communications",
+    "year": 2022,
+    "url": "https://www.nature.com/articles/s41467-022-30594-z",
+    "doi": "10.1038/s41467-022-30594-z",
+    "firstOrCoFirst": false,
+    "topic": "Photonics & Nanofabrication",
+    "publicationType": "journal"
+  },
+  {
+    "number": 21,
+    "authors": "M. Han, X. Guo, X. Chen, C. Liang, H. Zhao, Q. Zhang, W. Bai, F. Zhang, H. Wei, C. Wu, Q. Cui, S. Yao, B. Sun, Y. Yang, Q. Yang, Y. Ma, Z. Xue, J. W. Kwak, T. Jin, Q. Tu, E. Song, Z. Tian, Y. Mei, D. Fang, H. Zhang, Y. Huang, Y. Zhang, J. A. Rogers",
+    "title": "Submillimeter-scale multimaterial terrestrial robots",
+    "venue": "Science Robotics",
+    "year": 2022,
+    "url": "https://www.science.org/doi/abs/10.1126/scirobotics.Abn0602",
+    "doi": "10.1126/scirobotics.abn0602",
+    "firstOrCoFirst": false,
+    "topic": "Bioelectronics",
+    "publicationType": "journal"
+  },
+  {
+    "number": 20,
+    "authors": "Y. Salamin, B. Mills, G. Yang, Q. Yang, C. Swain, D. Oran, J. Sloan, C. Roques-Carmes, J. Beroz, S. E. Kooi, E. S. Boyden, M. Soljačić",
+    "title": "Three-dimensional optical crystals nanoprinted in a hydrogel",
+    "venue": "IEEE Conference on Lasers and Electro-Optics",
+    "year": 2022,
+    "url": "https://ieeexplore.ieee.org/abstract/document/9890505",
+    "doi": "10.1364/cleo_qels.2022.ff2d.1",
+    "firstOrCoFirst": false,
+    "topic": "Photonics & Nanofabrication",
+    "publicationType": "conference"
+  },
+  {
+    "number": 19,
+    "authors": "W. Bai, H. Guo, W. Ouyang, Y. Weng, C. Wu, Y. Liu, H. Zang, L. Jacobson, Y. Xu, D. Lu, Z. Hu, S. Li, H. M. Arafa, Q. Yang, A. M. Westman, M. R. MacEwan, J. A. Rogers, M. A. Pet",
+    "title": "Intramuscular near-infrared spectroscopy for muscle flap monitoring in a porcine model",
+    "venue": "Journal of Reconstructive Microsurgery",
+    "year": 2022,
+    "url": "https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0041-1732361",
+    "doi": "10.1055/s-0041-1732361",
+    "firstOrCoFirst": false,
+    "topic": "Bioelectronics",
+    "publicationType": "journal"
+  },
+  {
+    "number": 18,
+    "authors": "Q. Yang*, T. Wei*, R. T. Yin*, M. Wu*, Y. Xu*, J. Koo, Y. S. Choi, Z. Xie, S. W. Chen, I. Kandela, S. Yao, Y. Deng, R. Avila, T.-L. Liu, W. Bai, Y. Yang, M. Han, Q. Zhang, C. R. Haney, K. B. Lee, K. Aras, T. Wang, M.-H. Seo, H. Luan, S. M. Lee, A. Brikha, N. Ghoreishi-Haack, L. Tran, I. Stepien, F. Aird, E. A. Waters, X. Yu, A. Banks, G. D. Trachiotis, J. M. Torkelson, Y. Huang, Y. Kozorovitskiy, I. R. Efimov, J. A. Rogers",
+    "title": "Photocurable bioresorbable adhesives as functional interfaces between flexible bioelectronic devices and soft biological tissues",
+    "venue": "Nature Materials",
+    "year": 2021,
+    "url": "https://www.nature.com/articles/s41563-021-01051-x",
+    "doi": "10.1038/s41563-021-01051-x",
+    "firstOrCoFirst": true,
+    "topic": "Soft Matter & Hydrogels",
+    "press": [
+      {
+        "label": "News & Views",
+        "href": "https://www.nature.com/articles/s41563-021-01103-2"
+      }
+    ],
+    "publicationType": "journal"
+  },
+  {
+    "number": 17,
+    "authors": "Q. Yang*, Z. Hu*, J. A. Rogers",
+    "title": "Functional hydrogel interface materials for advanced bioelectronic devices",
+    "venue": "Accounts of Materials Research",
+    "year": 2021,
+    "url": "https://pubs.acs.org/doi/abs/10.1021/accountsmr.1c00142",
+    "doi": "10.1021/accountsmr.1c00142",
+    "firstOrCoFirst": true,
+    "topic": "Soft Matter & Hydrogels",
+    "publicationType": "journal"
+  },
+  {
+    "number": 16,
+    "authors": "H. Luan, Q. Zhang, T.-L. Liu, X. Wang, S. Zhao, H. Wang, S. Yao, Y. Xue, J. W. Kwak, W. Bai, Y. Xu, M. Han, K. Li, Z. Li, X. Ni, J. Ye, D. Choi, Q. Yang, J.-H. Kim, S. Li, S. Chen, C. Wu, D. Lu, J.-K. Chang, Z. Xie, Y. Huang, J. A. Rogers",
+    "title": "Complex 3D microfluidic architectures formed by mechanically guided compressive buckling",
+    "venue": "Science Advances",
+    "year": 2021,
+    "url": "https://www.science.org/doi/full/10.1126/sciadv.abj3686",
+    "doi": "10.1126/sciadv.abj3686",
+    "firstOrCoFirst": false,
+    "topic": "Bioelectronics",
+    "publicationType": "journal"
+  },
+  {
+    "number": 15,
+    "authors": "Y. S. Oh, J.-H. Kim, Z. Xie, S. Cho, H. Han, S. W. Jeon, M. Park, M. Namkoong, R. Avila, Z. Song, S.-U. Lee, K. Ko, J. Lee, J.-S. Lee, W. G. Min, B.-J. Lee, M. Choi, H. U. Chung, J. Kim, M. Han, J. Koo, Y. S. Choi, S. S. Kwak, S. B. Kim, J. Kim, J. Choi, C.-M. Kang, J. U. Kim, K. Kwon, S. M. Won, J. M. Baek, Y. Lee, S. Y. Kim, W. Lu, A. Vazquez-Guardado, H. Jeong, H. Ryu, G. Lee, K. Kim, S. Kim, M. S. Kim, J. Choi, D. Y. Choi, Q. Yang, H. Zhao, W. Bai, H. Jang, Y. Yu, J. Lim, X. Guo, B. H. Kim, S. Jeon, C. Davies, A. Banks, H. J. Sung, Y. Huang, I. Park, J. A. Rogers",
+    "title": "Battery-free, wireless soft sensors for continuous multi-site measurements of pressure and temperature from patients at risk for pressure injuries",
+    "venue": "Nature Communications",
+    "year": 2021,
+    "url": "https://www.nature.com/articles/s41467-021-25324-w",
+    "doi": "10.1038/s41467-021-25324-w",
+    "firstOrCoFirst": false,
+    "topic": "Bioelectronics",
+    "publicationType": "journal"
+  },
+  {
+    "number": 14,
+    "authors": "Q. Yang, Y. Gao, F. He, P. Hao",
+    "title": "Patterning in colloidal droplets by forced airflow",
+    "venue": "Journal of Applied Physics",
+    "year": 2021,
+    "url": "https://pubs.aip.org/aip/jap/article-abstract/129/2/024701/158301/Patterning-in-colloidal-droplets-by-forced-airflow?redirectedFrom=fulltext",
+    "doi": "10.1063/5.0026182",
+    "firstOrCoFirst": true,
+    "topic": "Soft Matter & Hydrogels",
+    "publicationType": "journal"
+  },
+  {
+    "number": 13,
+    "authors": "Y. S. Choi*, Y. Y. Hsueh*, J. Koo*, Q. Yang*, R. Avila, B. Hu, Z. Xie, G. Lee, Z. Ning, C. Liu, Y. Xu, Y. J. Lee, W. Zhao, J. Fang, Y. Deng, S. M. Lee, A. Vázquez-Guardado, I. Stepien, Y. Yan, J. W. Song, C. Haney, Y. S. Oh, W. Liu, H. J. Yoon, A. Banks, M. R. MacEwan, G. A. Ameer, W. Z. Ray, Y. Huang, T. Xie, C. K. Franz, S. Li, J. A. Rogers",
+    "title": "Stretchable, dynamic covalent polymers for soft, long-lived bioresorbable electronic stimulators designed to facilitate neuromuscular regeneration",
+    "venue": "Nature Communications",
+    "year": 2020,
+    "url": "https://www.nature.com/articles/s41467-020-19660-6",
+    "doi": "10.1038/s41467-020-19660-6",
+    "firstOrCoFirst": true,
+    "topic": "Bioresorbable Systems",
+    "publicationType": "journal"
+  },
+  {
+    "number": 12,
+    "authors": "M. Han, L. Chen, K. Aras, C. Liang, X. Chen, H. Zhao, K. Li, N. R. Faye, B. Sun, J. H. Kim, W. Bai, Q. Yang, Y. Ma, W. Lu, E. Song, J. M. Baek, Y. Lee, C. Liu, J. B. Model, G. Yang, R. Ghaffari, Y. Huang, I. R. Efimov, J. A. Rogers",
+    "title": "Catheter-integrated soft multilayer electronic arrays for multiplexed sensing and actuation during cardiac surgery",
+    "venue": "Nature Biomedical Engineering",
+    "year": 2020,
+    "url": "https://www.nature.com/articles/s41551-020-00604-w",
+    "doi": "10.1038/s41551-020-00604-w",
+    "firstOrCoFirst": false,
+    "topic": "Bioelectronics",
+    "publicationType": "journal"
+  },
+  {
+    "number": 11,
+    "authors": "D. Lu, Y. Yan, Y. Deng, Q. Yang, J. Zhao, M. H. Seo, W. Bai, M. R. MacEwan, Y. Huang, W. Z. Ray, J. A. Rogers",
+    "title": "Bioresorbable wireless sensors as temporary implants for in vivo measurements of pressure",
+    "venue": "Advanced Functional Materials",
+    "year": 2020,
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.202003754",
+    "doi": "10.1002/adfm.202003754",
+    "firstOrCoFirst": false,
+    "topic": "Bioresorbable Systems",
+    "publicationType": "journal"
+  },
+  {
+    "number": 10,
+    "authors": "D. Lu, Y. Yan, R. Avila, I. Kandela, I. Stepien, M. H. Seo, W. Bai, Q. Yang, C. Li, C. R. Haney, E. A. Waters, M. R. MacEwan, Y. Huang, W. Z. Ray, J. A. Rogers",
+    "title": "Bioresorbable, wireless, passive sensors as temporary implants for monitoring regional body temperature",
+    "venue": "Advanced Healthcare Materials",
+    "year": 2020,
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adhm.202000942",
+    "doi": "10.1002/adhm.202000942",
+    "firstOrCoFirst": false,
+    "topic": "Bioresorbable Systems",
+    "publicationType": "journal"
+  },
+  {
+    "number": 9,
+    "authors": "Q. Yang, C. Lv, P. Hao, F. He, Y. Ouyang, F. Niu",
+    "title": "Air bubble-triggered suppression of the coffee-ring effect",
+    "venue": "Colloid and Interface Science Communications",
+    "year": 2020,
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S2215038220300649",
+    "doi": "10.1016/j.colcom.2020.100284",
+    "firstOrCoFirst": true,
+    "topic": "Soft Matter & Hydrogels",
+    "publicationType": "journal"
+  },
+  {
+    "number": 8,
+    "authors": "Q. Yang*, S. Lee*, Y. Xue*, Y. Yan, T. L. Liu, S. K. Kang, Y. J. Lee, S. H. Lee, M. H. Seo, D. Lu, J. Koo, M. R. MacEwan, R. T. Yin, W. Z. Ray, Y. Huang, J. A. Rogers",
+    "title": "Materials, mechanics designs, and bioresorbable multisensor platforms for pressure monitoring in the intracranial space",
+    "venue": "Advanced Functional Materials",
+    "year": 2020,
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.201910718",
+    "doi": "10.1002/adfm.201910718",
+    "firstOrCoFirst": true,
+    "topic": "Bioresorbable Systems",
+    "publicationType": "journal"
+  },
+  {
+    "number": 7,
+    "authors": "D. Lu, T. L. Liu, J. K. Chang, D. Peng, Y. Zhang, J. Shin, T. Hang, W. Bai, Q. Yang, J. A. Rogers",
+    "title": "Transient light-emitting diodes constructed from semiconductors and transparent conductors that biodegrade under physiological conditions",
+    "venue": "Advanced Materials",
+    "year": 2019,
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adma.201902739",
+    "doi": "10.1002/adma.201902739",
+    "firstOrCoFirst": false,
+    "topic": "Bioresorbable Systems",
+    "publicationType": "journal"
+  },
+  {
+    "number": 6,
+    "authors": "W. Bai, J. Shin, R. Fu, I. Kandela, D. Lu, X. Ni, Y. Park, Z. Liu, T. Hang, D. Wu, Y. Liu, C. R. Haney, I. Stepien, Q. Yang, J. Zhao, K. R. Nandoliya, H. Zhang, X. Sheng, L. Yin, K. MacRenaris, A. Brikha, F. Aird, M. Pezhouh, J. Hornick, W. Zhou, J. A. Rogers",
+    "title": "Bioresorbable photonic devices for the spectroscopic characterization of physiological status and neural activity",
+    "venue": "Nature Biomedical Engineering",
+    "year": 2019,
+    "url": "https://www.nature.com/articles/s41551-019-0435-y",
+    "doi": "10.1038/s41551-019-0435-y",
+    "firstOrCoFirst": false,
+    "topic": "Photonics & Nanofabrication",
+    "publicationType": "journal"
+  },
+  {
+    "number": 5,
+    "authors": "J. K. Chang, M. A. B. Emon, C. S. Li, Q. Yang, H. P. Chang, Z. Yang, C. I. Wu, M. T. Saif, J. A. Rogers",
+    "title": "Cytotoxicity and in vitro degradation kinetics of foundry-compatible semiconductor nanomembranes and electronic microcomponents",
+    "venue": "ACS Nano",
+    "year": 2018,
+    "url": "https://pubs.acs.org/doi/abs/10.1021/acsnano.8b04513",
+    "doi": "10.1021/acsnano.8b04513",
+    "firstOrCoFirst": false,
+    "topic": "Bioresorbable Systems",
+    "publicationType": "journal"
+  },
+  {
+    "number": 4,
+    "authors": "W. Bai, H. Yang, Y. Ma, H. Chen, J. Shin, Y. Liu, Q. Yang, I. Kandela, Z. Liu, S. Kang, C. Wei, C. R. Haney, A. Brikha, X. Ge, X. Feng, P. V. Braun, Y. Huang, W. Zhou, J. A. Rogers",
+    "title": "Flexible transient optical waveguides and surface-wave biosensors constructed from monocrystalline silicon",
+    "venue": "Advanced Materials",
+    "year": 2018,
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adma.201801584",
+    "doi": "10.1002/adma.201801584",
+    "firstOrCoFirst": false,
+    "topic": "Photonics & Nanofabrication",
+    "publicationType": "journal"
+  },
+  {
+    "number": 3,
+    "authors": "Y. Li, Y. Ma, C. Wei, H. Luan, S. Xu, M. Han, H. Zhao, C. Liang, Q. Yang, Y. Yang, K. E. Crawford, X. Feng, Y. Huang, J. A. Rogers",
+    "title": "Thin, millimeter scale fingernail sensors for thermal characterization of nail bed tissue",
+    "venue": "Advanced Functional Materials",
+    "year": 2018,
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.201801380",
+    "doi": "10.1002/adfm.201801380",
+    "firstOrCoFirst": false,
+    "topic": "Bioelectronics",
+    "publicationType": "journal"
+  },
+  {
+    "number": 2,
+    "authors": "J. Li, A. D. Celiz, J. Yang, Q. Yang, I. Wamala, W. Whyte, B. R. Seo, N. V. Vasilyev, J. J. Vlassak, Z. Suo, D. J. Mooney",
+    "title": "Tough adhesives for diverse wet surfaces",
+    "venue": "Science",
+    "year": 2017,
+    "url": "https://www.science.org/doi/full/10.1126/science.aah6362",
+    "doi": "10.1126/science.aah6362",
+    "firstOrCoFirst": false,
+    "topic": "Soft Matter & Hydrogels",
+    "publicationType": "journal"
+  },
+  {
+    "number": 1,
+    "authors": "R. Bai, Q. Yang, J. Tang, X. Morelle, J. J. Vlassak, Z. Suo",
+    "title": "Fatigue fracture of tough hydrogels",
+    "venue": "Extreme Mechanics Letters",
+    "year": 2017,
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352431617300731",
+    "doi": "10.1016/j.eml.2017.07.002",
+    "firstOrCoFirst": false,
+    "topic": "Soft Matter & Hydrogels",
+    "publicationType": "journal"
+  }
+]

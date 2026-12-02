@@ -1,0 +1,90 @@
+[
+  {
+    "id": "nature-photonics-2026",
+    "kicker": "3D Nanofabrication & Photonics",
+    "title": "Isotropic shrinkage of patterned vacancies enables three-dimensional nanoprecise metastructures for visible light applications",
+    "shortCaption": "3D nanoprecise optical computing devices",
+    "venue": "Nature Photonics",
+    "year": 2026,
+    "image": "assets/images/hl-01-nature-photonics-2026.png",
+    "url": "https://www.nature.com/articles/s41566-026-01896-1",
+    "pubNumber": 37
+  },
+  {
+    "id": "nature-electronics-2022",
+    "kicker": "Bioresorbable MEMS (Cover)",
+    "title": "Ecoresorbable and bioresorbable microelectromechanical systems",
+    "shortCaption": "Degrading the MEMS",
+    "venue": "Nature Electronics",
+    "year": 2022,
+    "image": "assets/images/hl-02-nature-electronics-2022.png",
+    "url": "https://www.nature.com/articles/s41928-022-00791-1",
+    "pubNumber": 26
+  },
+  {
+    "id": "science-2022",
+    "kicker": "Transient Neural Interfaces",
+    "title": "Soft, bioresorbable coolers for reversible conduction block of peripheral nerves",
+    "shortCaption": "Cooling the nerve",
+    "venue": "Science",
+    "year": 2022,
+    "image": "assets/images/hl-03-science-2022.png",
+    "url": "https://www.science.org/doi/full/10.1126/science.abl8532",
+    "pubNumber": 25
+  },
+  {
+    "id": "nature-materials-2021",
+    "kicker": "Hydrogel Bio-Interfaces",
+    "title": "Photocurable bioresorbable adhesives as functional interfaces between flexible bioelectronic devices and soft biological tissues",
+    "shortCaption": "Functioning the interface",
+    "venue": "Nature Materials",
+    "year": 2021,
+    "image": "assets/images/hl-04-nature-materials-2021.png",
+    "url": "https://www.nature.com/articles/s41563-021-01051-x",
+    "pubNumber": 18
+  },
+  {
+    "id": "nature-comms-2022",
+    "kicker": "Sustainable Microfabrication",
+    "title": "High-speed, scanned laser structuring of multi-layered eco/bioresorbable materials for advanced electronic systems",
+    "shortCaption": "Processing the sustainability",
+    "venue": "Nature Communications",
+    "year": 2022,
+    "image": "assets/images/hl-05-nature-comms-2022.png",
+    "url": "https://www.nature.com/articles/s41467-022-34173-0",
+    "pubNumber": 27
+  },
+  {
+    "id": "nature-comms-2020",
+    "kicker": "Dynamic Covalent Polymers",
+    "title": "Stretchable, dynamic covalent polymers for soft, long-lived bioresorbable electronic stimulators designed to facilitate neuromuscular regeneration",
+    "shortCaption": "Regenerating the nerve",
+    "venue": "Nature Communications",
+    "year": 2020,
+    "image": "assets/images/hl-06-nature-comms-2020.png",
+    "url": "https://www.nature.com/articles/s41467-020-19660-6",
+    "pubNumber": 13
+  },
+  {
+    "id": "afm-2020",
+    "kicker": "Bioresorbable Multisensors",
+    "title": "Materials, mechanics designs, and bioresorbable multisensor platforms for pressure monitoring in the intracranial space",
+    "shortCaption": "Monitoring the brain",
+    "venue": "Advanced Functional Materials",
+    "year": 2020,
+    "image": "assets/images/hl-07-afm-2020.png",
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.201910718",
+    "pubNumber": 8
+  },
+  {
+    "id": "amr-2021",
+    "kicker": "Review & Perspective",
+    "title": "Functional hydrogel interface materials for advanced bioelectronic devices",
+    "shortCaption": "Reviewing the interface",
+    "venue": "Accounts of Materials Research",
+    "year": 2021,
+    "image": "assets/images/hl-08-amr-2021.png",
+    "url": "https://pubs.acs.org/doi/abs/10.1021/accountsmr.1c00142",
+    "pubNumber": 17
+  }
+]

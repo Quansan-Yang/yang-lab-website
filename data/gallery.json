@@ -1,0 +1,124 @@
+{
+  "collections": [
+    {
+      "id": "group-2026",
+      "date": "May 2026",
+      "title": "Yang Lab Group Photos",
+      "description": "Group portraits in the NanoES laboratory at the University of Washington.",
+      "link": null,
+      "photos": [
+        {
+          "src": "assets/images/group-may-2026-hero.jpg",
+          "alt": "Yang Lab group portrait in NanoES, May 2026",
+          "caption": "The Yang Lab at NanoES (May 2026)",
+          "position": "50% 42%"
+        },
+        {
+          "src": "assets/images/group-may-2026-alt.jpg",
+          "alt": "Yang Lab group celebration photo in NanoES, May 2026",
+          "caption": "NanoES lab group photo (May 2026)",
+          "position": "50% 24%"
+        }
+      ]
+    },
+    {
+      "id": "uw-expo-2026",
+      "date": "2026",
+      "title": "UW ITHS / KEMi Expo 2026",
+      "description": "Xunqi presented research supported by the Kren Engineering-based Medicine Initiative (KEMi) at the UW Expo 2026.",
+      "link": {
+        "label": "UW Expo 2026 details",
+        "href": "https://www.iths.org/expo26/"
+      },
+      "photos": [
+        {
+          "src": "assets/images/gallery-uw-expo-2026-xunqi.jpg",
+          "alt": "Xunqi Zhang presenting at UW Expo 2026",
+          "caption": "Xunqi Zhang presenting at UW Expo 2026",
+          "position": "50% 35%"
+        }
+      ]
+    },
+    {
+      "id": "mse-showcase-2026",
+      "date": "2026",
+      "title": "MSE Research & Industry Showcase 2026",
+      "description": "Daniel and Michel presented their posters at the UW Materials Science & Engineering Research & Industry Showcase 2026.",
+      "link": {
+        "label": "MSE Showcase overview",
+        "href": "https://mse.washington.edu/news/mse-research-industry-showcase"
+      },
+      "photos": [
+        {
+          "src": "assets/images/gallery-showcase-2026-1.jpg",
+          "alt": "Yang Lab student at MSE Research & Industry Showcase 2026",
+          "caption": "Poster session at MSE Showcase 2026",
+          "position": "50% 25%"
+        },
+        {
+          "src": "assets/images/gallery-showcase-2026-2.jpg",
+          "alt": "Daniel and Michel standing beside posters at MSE Research & Industry Showcase 2026",
+          "caption": "Daniel and Michel at MSE Showcase 2026",
+          "position": "50% 28%"
+        },
+        {
+          "src": "assets/images/gallery-showcase-2026-3.jpg",
+          "alt": "Yang Lab members together at MSE Research & Industry Showcase 2026",
+          "caption": "Lab members at MSE Showcase 2026",
+          "position": "50% 22%"
+        }
+      ]
+    },
+    {
+      "id": "summer-party-2025",
+      "date": "Summer 2025",
+      "title": "Yang Lab Summer Celebration",
+      "description": "The lab gathered in Seattle to celebrate our first year together at the University of Washington.",
+      "link": null,
+      "photos": [
+        {
+          "src": "assets/images/gallery-party-2025-1.jpg",
+          "alt": "Yang Lab members standing in front of an illuminated butterfly wing display during the Summer 2025 outing",
+          "caption": "Summer 2025 group outing in Seattle",
+          "position": "50% 60%"
+        },
+        {
+          "src": "assets/images/gallery-party-2025-2.jpg",
+          "alt": "Yang Lab members gathered around a restaurant dinner table during the Summer 2025 celebration",
+          "caption": "First-year celebration dinner (Summer 2025)",
+          "position": "50% 52%"
+        }
+      ]
+    },
+    {
+      "id": "mse-showcase-2025",
+      "date": "2025",
+      "title": "MSE Research & Industry Showcase 2025 & Outreach",
+      "description": "Jiaheng and William presented their posters at the MSE Research & Industry Showcase 2025. Prof. Yang also presented at MSE Materials Camp 2025 and attended Sip & Chat on Robotics and Manufacturing.",
+      "link": {
+        "label": "MSE Showcase overview",
+        "href": "https://mse.washington.edu/news/mse-research-industry-showcase"
+      },
+      "photos": [
+        {
+          "src": "assets/images/gallery-showcase-2025-jiaheng.jpg",
+          "alt": "Jiaheng presenting a poster at MSE Showcase 2025",
+          "caption": "Jiaheng at MSE Showcase 2025",
+          "position": "50% 35%"
+        },
+        {
+          "src": "assets/images/gallery-showcase-2025-william.jpg",
+          "alt": "William presenting a poster at MSE Showcase 2025",
+          "caption": "William at MSE Showcase 2025",
+          "position": "50% 28%"
+        },
+        {
+          "src": "assets/images/gallery-showcase-2025-quansan.jpg",
+          "alt": "Prof. Quansan Yang speaking with colleagues at MSE Showcase 2025",
+          "caption": "Prof. Yang at MSE Showcase 2025",
+          "position": "50% 22%"
+        }
+      ]
+    }
+  ]
+}

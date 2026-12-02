@@ -1,0 +1,266 @@
+[
+  {
+    "date": "Nov 2026",
+    "year": 2026,
+    "category": "Awards",
+    "text": "Prof. Yang was named a Washington Research Foundation - Ronald S. Howell Distinguished Faculty Fellow at the University of Washington.",
+    "links": []
+  },
+  {
+    "date": "Oct 2026",
+    "year": 2026,
+    "category": "People",
+    "text": "Welcome to Dr. Yuxuan Guo, who joins The Yang Lab as a postdoctoral researcher.",
+    "links": []
+  },
+  {
+    "date": "Oct 2026",
+    "year": 2026,
+    "category": "Grants",
+    "text": "The Yang Lab received an Advanced Research Projects Agency for Health (ARPA-H) Delphi Award in collaboration with Prof. David Baker and Prof. Jiaobing Tu.",
+    "links": [
+      {
+        "label": "ARPA-H Delphi Award",
+        "href": "https://arpa-h.gov/explore-funding/awards/4749"
+      }
+    ]
+  },
+  {
+    "date": "Sep 2026",
+    "year": 2026,
+    "category": "People",
+    "text": "Welcome to Jiaxing Shen (Ph.D. student, MSE) and Sungeun Kim (visiting Ph.D. student, Korea University), who joined the lab this autumn.",
+    "links": []
+  },
+  {
+    "date": "Jul 2026",
+    "year": 2026,
+    "category": "Grants",
+    "text": "The Yang Lab received a SEMI FlexTech Award, funded by the Air Force Research Laboratory (AFRL), with Prof. Mutian Hua.",
+    "links": [
+      {
+        "label": "SEMI FlexTech",
+        "href": "https://www.semi.org/en/communities/flextech"
+      },
+      {
+        "label": "AFRL",
+        "href": "https://www.afrl.af.mil/"
+      }
+    ]
+  },
+  {
+    "date": "May 2026",
+    "year": 2026,
+    "category": "Awards",
+    "text": "Prof. Yang was voted Faculty of the Year by the junior class in UW Materials Science & Engineering. Teaching a course independently for the first time made this recognition especially meaningful - thank you to the students for such an engaging quarter.",
+    "image": "assets/images/news-faculty-of-the-year-2026.jpg",
+    "imageCaption": "UW MSE Faculty of the Year Award (2026).",
+    "links": [
+      {
+        "label": "UW MSE Awards",
+        "href": "https://mse.washington.edu/news/mseawards"
+      }
+    ]
+  },
+  {
+    "date": "Apr 2026",
+    "year": 2026,
+    "category": "Media & Service",
+    "text": "Daniel Mendoza was featured in the MolES Student Spotlight, sharing his path as a first-year Ph.D. student at the University of Washington.",
+    "links": [
+      {
+        "label": "MolES Student Spotlight",
+        "href": "https://www.moles.washington.edu/moles-student-spotlight/"
+      }
+    ]
+  },
+  {
+    "date": "Apr 2026",
+    "year": 2026,
+    "category": "Awards",
+    "text": "Daniel Mendoza received the MolE Service Award, recognizing one or two Ph.D. students annually for outstanding community service and public outreach. Congratulations, Daniel!",
+    "links": []
+  },
+  {
+    "date": "Apr 2026",
+    "year": 2026,
+    "category": "People",
+    "text": "Welcome to Dr. Dongmin Shi (Moore Foundation Postdoctoral Fellow) and Daniel Mendoza (MolES Ph.D. student) joining the lab.",
+    "links": []
+  },
+  {
+    "date": "Mar 2026",
+    "year": 2026,
+    "category": "Media & Service",
+    "text": "Prof. Yang was invited to serve as a judge for MIT Technology Review's Innovators Under 35 (Global List) in 2026.",
+    "links": []
+  },
+  {
+    "date": "Feb 2026",
+    "year": 2026,
+    "category": "Media & Service",
+    "text": "Collaborative papers on 3D nanoprecise optical metastructures via isotropic vacancy shrinkage and spatially modulated 3D nanophotonics were published in Nature Photonics and Light: Science & Applications.",
+    "links": [
+      {
+        "label": "Nature Photonics",
+        "href": "https://www.nature.com/articles/s41566-026-01896-1"
+      },
+      {
+        "label": "Light: Science & Applications",
+        "href": "https://www.nature.com/articles/s41377-025-02166-5"
+      }
+    ]
+  },
+  {
+    "date": "Nov 2025",
+    "year": 2025,
+    "category": "Awards",
+    "text": "Dr. Dongmin Shi was awarded a two-year Gordon and Betty Moore Foundation Postdoctoral Fellowship. Congratulations, Dongmin, and thank you to the Moore Foundation and the UW College of Engineering.",
+    "links": []
+  },
+  {
+    "date": "Aug 2025",
+    "year": 2025,
+    "category": "Media & Service",
+    "text": "Prof. Yang was appointed to the Youth Editorial Board of Nano-Micro Letters.",
+    "links": [
+      {
+        "label": "Nano-Micro Letters",
+        "href": "https://link.springer.com/journal/40820"
+      }
+    ]
+  },
+  {
+    "date": "Jun 2025",
+    "year": 2025,
+    "category": "Grants",
+    "text": "The Yang Lab received a Kren Engineering-based Medicine Initiative (KEMi) Project Award with Dr. Stephen McCartney.",
+    "links": [
+      {
+        "label": "KEMi Projects",
+        "href": "https://kemi.uw.edu/projects"
+      }
+    ]
+  },
+  {
+    "date": "Jun 2025",
+    "year": 2025,
+    "category": "Grants",
+    "text": "The Yang Lab received a Molecular Engineering & Sciences Institute (MolES) Pilot Award with Profs. Kat Steele, Jenny Robinson, and David Baker.",
+    "links": [
+      {
+        "label": "MolES Pilot Awards",
+        "href": "https://www.moles.washington.edu/2025-moles-pilot-awards-fund-three-groundbreaking-research-initiatives/"
+      }
+    ]
+  },
+  {
+    "date": "Apr 2025",
+    "year": 2025,
+    "category": "Grants",
+    "text": "The Yang Lab received a Northwest Nanotechnology Infrastructure (NNI) Seed Grant.",
+    "links": [
+      {
+        "label": "NNI Seed Grants",
+        "href": "https://www.nano.uw.edu/uw-nanoes-announces-four-awardees-of-northwest-nanotechnology-infrastructure-seed-grants/"
+      }
+    ]
+  },
+  {
+    "date": "Mar 2025",
+    "year": 2025,
+    "category": "Media & Service",
+    "text": "Prof. Yang served as a judge for MIT Technology Review's Innovators Under 35 (Global List) in 2025.",
+    "links": []
+  },
+  {
+    "date": "Mar 2025",
+    "year": 2025,
+    "category": "Awards",
+    "text": "Prof. Yang was named to the Fierce Electronics 40 Under 40 list in 2025.",
+    "links": [
+      {
+        "label": "Fierce Electronics 40 Under 40",
+        "href": "https://www.fierceelectronics.com/sensors/fierce-electronics-40-under-40-full-monty"
+      }
+    ]
+  },
+  {
+    "date": "2023",
+    "year": 2023,
+    "category": "Awards",
+    "text": "Prof. Yang was named to MIT Technology Review's Innovators Under 35 (Global List) and Forbes 30 Under 30 in Science (North America).",
+    "prior": true,
+    "links": [
+      {
+        "label": "MIT TR35 Profile",
+        "href": "https://www.innovatorsunder35.com/the-list/quansan-yang/"
+      },
+      {
+        "label": "Forbes 30 Under 30",
+        "href": "https://www.forbes.com/profile/quansan-yang/?sh=320c8e2ca82e"
+      }
+    ]
+  },
+  {
+    "date": "2022",
+    "year": 2022,
+    "category": "Media & Service",
+    "text": "Bio/ecoresorbable MEMS research was featured on the August cover of Nature Electronics, accompanied by an Editorial ('Making electronics that don't last'), a Research Briefing, and coverage in TechXplore.",
+    "prior": true,
+    "image": "assets/images/news-nature-electronics-cover.png",
+    "imageCaption": "Nature Electronics, Volume 5, Issue 8 Cover (August 2022).",
+    "links": [
+      {
+        "label": "August Issue Cover",
+        "href": "https://www.nature.com/natelectron/volumes/5/issues/8"
+      },
+      {
+        "label": "Editorial",
+        "href": "https://www.nature.com/articles/s41928-022-00834-7"
+      },
+      {
+        "label": "Research Briefing",
+        "href": "https://www.nature.com/articles/s41928-022-00796-w"
+      },
+      {
+        "label": "TechXplore",
+        "href": "https://techxplore.com/news/2022-08-transient-microelectromechanical-self-dissolve.html"
+      }
+    ]
+  },
+  {
+    "date": "2022",
+    "year": 2022,
+    "category": "Media & Service",
+    "text": "Soft, bioresorbable nerve cooler research in Science was highlighted by a Perspective ('Cooling the pain' by Shan Jiang and Guosong Hong), Northwestern Now, and Science News.",
+    "prior": true,
+    "links": [
+      {
+        "label": "Science Perspective",
+        "href": "https://www.science.org/doi/10.1126/science.abm8159"
+      },
+      {
+        "label": "Northwestern News",
+        "href": "https://news.northwestern.edu/stories/2022/06/dissolving-implant-relieves-pain-without-drugs/"
+      },
+      {
+        "label": "Science News",
+        "href": "https://www.sciencenews.org/article/nerve-cooler-pain-relief-electronic-implant"
+      }
+    ]
+  },
+  {
+    "date": "2021",
+    "year": 2021,
+    "category": "Media & Service",
+    "text": "Prof. Tsuyoshi Sekitani authored a Nature Materials News & Views piece ('A photocurable bioelectronics tissue-interface') highlighting our hydrogel bioelectronic interface paper.",
+    "prior": true,
+    "links": [
+      {
+        "label": "Nature Materials News & Views",
+        "href": "https://www.nature.com/articles/s41563-021-01103-2"
+      }
+    ]
+  }
+]
