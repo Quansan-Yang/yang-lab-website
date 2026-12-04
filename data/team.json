@@ -246,6 +246,19 @@
           "outside": ""
         },
         {
+          "name": "Jeremy Wilson",
+          "role": "Undergraduate Student",
+          "startYear": "2026",
+          "status": "active",
+          "photo": null,
+          "initials": "JW",
+          "plateSubtitle": "B.S. · UW MSE",
+          "education": [
+            "B.S. Student, Materials Science & Engineering, University of Washington"
+          ],
+          "outside": "Running, surfing, mountain biking, snowboarding, and hiking."
+        },
+        {
           "name": "Yuxuan (Jason) Chen",
           "role": "Undergraduate Student",
           "startYear": "2026",
@@ -257,15 +270,76 @@
             "Undergraduate Student, University of Washington"
           ],
           "outside": ""
+        },
+        {
+          "name": "Rowan Ogilvie",
+          "role": "Undergraduate Student",
+          "startYear": "2026",
+          "status": "active",
+          "photo": null,
+          "initials": "RO",
+          "plateSubtitle": "B.S. · UW MSE",
+          "education": [
+            "B.S. Student, Materials Science & Engineering, University of Washington"
+          ],
+          "outside": ""
+        },
+        {
+          "name": "Cho Ge",
+          "role": "Undergraduate Student",
+          "startYear": "2026",
+          "status": "active",
+          "photo": null,
+          "initials": "CG",
+          "plateSubtitle": "B.S. · UW MSE",
+          "education": [
+            "B.S. Student, Materials Science & Engineering, University of Washington"
+          ],
+          "outside": ""
         }
       ]
     }
   ],
   "alumni": [
     {
+      "name": "Xiaoye Yu, Ph.D.",
+      "degree": "Postdoctoral Researcher",
+      "years": "2025"
+    },
+    {
       "name": "Michel Bernardo",
       "degree": "M.S. in Materials Science & Engineering",
       "years": "2025-2026"
+    },
+    {
+      "name": "Carter Archuleta",
+      "degree": "M.S. Student in Mechanical Engineering",
+      "years": "2026"
+    },
+    {
+      "name": "Jiaheng Xue",
+      "degree": "M.S. in Materials Science & Engineering",
+      "years": "2025"
+    },
+    {
+      "name": "William S. Berman",
+      "degree": "M.S. Student in Materials Science & Engineering",
+      "years": "2025"
+    },
+    {
+      "name": "Wanling (Wendy) He",
+      "degree": "Visiting Undergraduate Researcher",
+      "years": "Summer 2025"
+    },
+    {
+      "name": "Prisha Dhawan",
+      "degree": "Undergraduate Researcher, Bioengineering",
+      "years": "2025-2026"
+    },
+    {
+      "name": "Evan Chang",
+      "degree": "Undergraduate Researcher, Materials Science & Engineering",
+      "years": "2026"
     }
   ]
 }

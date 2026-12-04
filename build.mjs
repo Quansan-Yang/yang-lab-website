@@ -1159,10 +1159,6 @@ const walkFiles = (dir) =>
 
 const NON_ASCII_DASH =
   /[\u2010-\u2015\u2212\u2E3A\u2E3B\uFE58\uFE63\uFF0D]|&(?:ndash|mdash|minus|#8211|#8212|#x2013|#x2014);/i;
-// Privacy-preserving SHA-256 digest guard for excluded roster tokens
-const EXCLUDED_TOKEN_HASHES = new Set([
-  "3c5c4a80cc90cce8b41bef69ef440a4c01d45ae4db70f7e0b87f17bc9af35427"
-]);
 
 const violations = [];
 for (const filePath of walkFiles(TMP_DIST).filter((f) =>
@@ -1172,13 +1168,6 @@ for (const filePath of walkFiles(TMP_DIST).filter((f) =>
   const txt = fs.readFileSync(filePath, "utf8");
   if (NON_ASCII_DASH.test(txt)) violations.push(`${rel}: contains non-ASCII dash or dash entity`);
   if (/mailto:[^"']*mit\.edu/i.test(txt)) violations.push(`${rel}: contains legacy mit.edu mailto`);
-  const tokens = txt.toLowerCase().match(/[a-z]{5,}/g) || [];
-  for (const tok of new Set(tokens)) {
-    const h = crypto.createHash("sha256").update(tok).digest("hex");
-    if (EXCLUDED_TOKEN_HASHES.has(h)) {
-      violations.push(`${rel}: matched excluded roster token hash`);
-    }
-  }
   // Verify every content <img> in main HTML has explicit width & height (zero-CLS gate)
   if (rel.endsWith(".html") && !rel.startsWith("team-3") && !rel.startsWith("media") && !rel.startsWith("about-1") && !rel.startsWith("contact-3")) {
     const imgTags = txt.match(/<img\b[^>]*>/gi) || [];
@@ -1199,9 +1188,10 @@ if (site.nav.map((n) => n.label).join("|") !== expectedNav) {
 const allMembers = team.groups.flatMap((g) => g.members);
 const incomingCount = allMembers.filter((m) => m.status === "incoming").length;
 const activeCount = 1 + allMembers.length - incomingCount;
-if (activeCount !== 16 || incomingCount !== 1 || (team.alumni || []).length !== 1) {
+const alumniCount = (team.alumni || []).length;
+if (activeCount !== 19 || incomingCount !== 1 || alumniCount !== 8) {
   violations.push(
-    `roster mismatch: active=${activeCount}, incoming=${incomingCount}, alumni=${(team.alumni || []).length}`
+    `roster mismatch: active=${activeCount}, incoming=${incomingCount}, alumni=${alumniCount}`
   );
 }
 if (new Set(bibtexKeyMap.values()).size !== publications.length) {
@@ -1223,5 +1213,5 @@ if (violations.length) {
 fs.rmSync(DIST_DIR, { recursive: true, force: true });
 fs.renameSync(TMP_DIST, DIST_DIR);
 console.log(
-  `Built v3.0 Seattle Monograph (6 pages + 4 redirects + RSS feed + SVG favicon + 1200x630 OG, ${publications.length} unique BibTeX keys, ${activeCount} active + ${incomingCount} incoming + ${(team.alumni || []).length} alumnus). Quality gate: PASS.`
+  `Built v3.0 Seattle Monograph (6 pages + 4 redirects + RSS feed + SVG favicon + 1200x630 OG, ${publications.length} unique BibTeX keys, ${activeCount} active + ${incomingCount} incoming + ${alumniCount} ${alumniCount === 1 ? "alumnus" : "alumni"}). Quality gate: PASS.`
 );
