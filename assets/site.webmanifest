@@ -1,0 +1,21 @@
+{
+  "name": "The Yang Lab | University of Washington",
+  "short_name": "The Yang Lab",
+  "description": "Materials Science & Engineering, University of Washington (NanoES & MolES).",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#fcfbf9",
+  "theme_color": "#fcfbf9",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,7 +1,8 @@
 /* ==========================================================================
-   The Yang Lab - University of Washington (v2.1 "Seattle Monograph")
-   Editorial academic monograph design crafted for visual calm, scientific
-   authority, WCAG 2.1 AA legibility, and effortless long-term maintenance.
+   The Yang Lab - University of Washington (v3.0 "Quiet Prestige" Monograph)
+   Editorial academic monograph crafted from a 621-institute & lab survey:
+   optical typography, calm natural-case masthead, architectural framing,
+   micro-interaction restraint, WCAG 2.1 AA contrast, and Swiss print view.
    ========================================================================== */
 
 :root {
@@ -14,9 +15,10 @@
   --ink-2: #484652;
   --ink-3: #615e6d;            /* >= 5.6:1 on paper/tint/white (WCAG AA) */
   --ink-on-dark: #f5f3ef;
-  --ink-on-dark-muted: rgba(245, 243, 239, 0.76);
+  --ink-on-dark-muted: rgba(245, 243, 239, 0.78);
 
   --rule: #e4e1d8;
+  --rule-subtle: rgba(228, 225, 216, 0.72);
   --rule-dark: rgba(245, 243, 239, 0.16);
   --input-border: #8e8a7e;     /* >= 3.3:1 on paper (WCAG 1.4.11 UI) */
 
@@ -27,8 +29,10 @@
   --uw-gold-light: #cbb784;    /* High-contrast gold on obsidian dark */
 
   --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
-    --font-body: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-body: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Architectural deceleration physics */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
 
   /* Disciplined type scale */
   --fs-xs: 0.78rem;
@@ -38,10 +42,9 @@
   --fs-lg: 1.42rem;
   --fs-xl: clamp(1.75rem, 2.8vw, 2.35rem);
   --fs-2xl: clamp(2.35rem, 4.4vw, 3.55rem);
-  --fs-hero: clamp(2.4rem, 4.6vw, 4.05rem);
 
   --max-w: 1200px;
-  --header-h: 78px;
+  --header-h: 72px;
 }
 
 *, *::before, *::after {
@@ -64,8 +67,21 @@ body {
   background: var(--bg-paper);
   line-height: 1.7;
   overflow-x: clip;
+  font-kerning: normal;
+  font-feature-settings: "kern" 1, "liga" 1;
+  text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(75, 46, 131, 0.14);
+  color: var(--ink-1);
+}
+
+.site-footer ::selection {
+  background: rgba(203, 183, 132, 0.28);
+  color: #ffffff;
 }
 
 img {
@@ -77,7 +93,7 @@ img {
 a {
   color: var(--ink-1);
   text-decoration: none;
-  transition: color 0.18s ease, opacity 0.18s ease, border-color 0.18s ease;
+  transition: color 0.22s var(--ease-editorial), opacity 0.22s var(--ease-editorial), border-color 0.22s var(--ease-editorial);
 }
 
 a:focus-visible,
@@ -92,6 +108,10 @@ select:focus-visible {
 .lightbox button:focus-visible {
   outline: 2px solid var(--uw-gold-light);
   outline-offset: 3px;
+}
+
+.print-masthead {
+  display: none;
 }
 
 .skip-link {
@@ -119,19 +139,38 @@ select:focus-visible {
   padding-right: clamp(22px, 4.5vw, 52px);
 }
 
-/* ---------- Refined Editorial Text Links (Calm Natural Case) ---------- */
+/* ---------- Refined Editorial Text Links & Micro-Arrows ---------- */
+
+.link-arrow {
+  display: inline-block;
+  flex-shrink: 0;
+  vertical-align: -1px;
+  margin-left: 5px;
+  opacity: 0.72;
+  transition: transform 0.28s var(--ease-editorial), opacity 0.22s var(--ease-editorial);
+}
 
 .editorial-link {
   display: inline-flex;
-  align-items: baseline;
-  gap: 6px;
+  align-items: center;
+  gap: 1px;
   font-family: var(--font-body);
   font-size: 0.94rem;
   font-weight: 500;
-  letter-spacing: 0.015em;
+  letter-spacing: 0.01em;
   color: var(--ink-1);
   padding-bottom: 3px;
   border-bottom: 1px solid var(--uw-gold);
+}
+
+.editorial-link--btn {
+  background: transparent;
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+  padding-left: 0;
+  padding-right: 0;
+  cursor: pointer;
 }
 
 .editorial-link:hover {
@@ -139,9 +178,30 @@ select:focus-visible {
   border-bottom-color: var(--uw-purple);
 }
 
+.editorial-link:hover .link-arrow--right,
+.bib-text-link:hover .link-arrow--right {
+  transform: translateX(3px);
+  opacity: 1;
+}
+
+.editorial-link:hover .link-arrow--ext,
+.bib-text-link:hover .link-arrow--ext,
+.bib-press-link:hover .link-arrow--ext,
+.chronicle-links a:hover .link-arrow--ext,
+.footer-list a:hover .link-arrow--ext,
+.footer-inline-link:hover .link-arrow--ext {
+  transform: translate(2px, -2px);
+  opacity: 1;
+}
+
+.footer-top-link:hover .link-arrow--up {
+  transform: translateY(-2px);
+  opacity: 1;
+}
+
 .prose-link {
   color: var(--uw-purple);
-  border-bottom: 1px solid rgba(75, 46, 131, 0.36);
+  border-bottom: 1px solid rgba(75, 46, 131, 0.34);
   padding-bottom: 1px;
 }
 
@@ -150,16 +210,54 @@ select:focus-visible {
   border-bottom-color: var(--uw-purple-deep);
 }
 
-/* ---------- Sticky Masthead Navigation ---------- */
+/* Tactile 1-click Copy micro-button beside email */
+.email-copy-cluster {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.micro-copy-btn {
+  border: 1px solid var(--input-border);
+  background: transparent;
+  color: var(--ink-2);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  min-height: 28px;
+  padding: 3px 10px;
+  cursor: pointer;
+  transition: color 0.2s var(--ease-editorial), border-color 0.2s var(--ease-editorial), background-color 0.2s var(--ease-editorial);
+}
+
+.micro-copy-btn:hover {
+  color: var(--uw-purple);
+  border-color: var(--uw-purple);
+}
+
+.micro-copy-btn.copied {
+  color: var(--uw-purple);
+  border-color: var(--uw-purple);
+  background: rgba(75, 46, 131, 0.06);
+}
+
+/* ---------- Sticky Masthead Navigation (Calm Natural Case) ---------- */
 
 .site-header {
   position: sticky;
   top: 0;
   z-index: 200;
-  background: rgba(252, 251, 249, 0.96);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: rgba(252, 251, 249, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--rule);
+  transition: box-shadow 0.32s var(--ease-editorial), background-color 0.32s var(--ease-editorial);
+}
+
+.site-header.is-scrolled {
+  background: rgba(252, 251, 249, 0.98);
+  box-shadow: 0 2px 16px rgba(22, 21, 28, 0.045);
 }
 
 .header-inner {
@@ -178,9 +276,16 @@ select:focus-visible {
 }
 
 .brand-mark {
-  height: 25px;
+  height: 24px;
   width: auto;
   object-fit: contain;
+}
+
+.brand-divider {
+  width: 1px;
+  height: 24px;
+  background: var(--rule);
+  flex-shrink: 0;
 }
 
 .brand-text {
@@ -191,33 +296,31 @@ select:focus-visible {
 
 .brand-title {
   font-family: var(--font-body);
-  font-size: 0.98rem;
+  font-size: 1.03rem;
   font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: -0.01em;
   color: var(--ink-1);
 }
 
 .brand-sub {
   margin-top: 2px;
   font-family: var(--font-body);
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   color: var(--ink-3);
 }
 
 .site-nav {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 30px;
 }
 
 .nav-link {
   position: relative;
   font-family: var(--font-body);
-  font-size: 0.85rem;
+  font-size: 0.94rem;
   font-weight: 400;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.005em;
   color: var(--ink-2);
   padding: 6px 0;
 }
@@ -232,12 +335,16 @@ select:focus-visible {
   background: var(--uw-purple);
   transform: scaleX(0);
   transform-origin: left center;
-  transition: transform 0.2s ease;
+  transition: transform 0.28s var(--ease-editorial);
 }
 
 .nav-link:hover,
 .nav-link[aria-current="page"] {
   color: var(--ink-1);
+}
+
+.nav-link[aria-current="page"] {
+  font-weight: 500;
 }
 
 .nav-link:hover::after,
@@ -273,7 +380,7 @@ select:focus-visible {
 .mobile-drawer .nav-link {
   display: block;
   padding: 13px 0;
-  font-size: 0.95rem;
+  font-size: 0.98rem;
   color: var(--ink-1);
   border-bottom: 1px solid var(--rule);
 }
@@ -317,7 +424,7 @@ select:focus-visible {
   font-family: var(--font-body);
   font-size: var(--fs-xs);
   font-weight: 500;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.13em;
   text-transform: uppercase;
   color: var(--uw-gold-ink);
 }
@@ -338,6 +445,7 @@ select:focus-visible {
   line-height: 1.04;
   letter-spacing: -0.016em;
   color: var(--ink-1);
+  text-wrap: balance;
 }
 
 .hero-aside-meta {
@@ -355,6 +463,7 @@ select:focus-visible {
   font-size: 0.93rem;
   line-height: 1.45;
   color: var(--ink-2);
+  text-wrap: pretty;
 }
 
 .hero-location {
@@ -370,11 +479,20 @@ select:focus-visible {
 }
 
 .hero-plate-frame {
+  position: relative;
   aspect-ratio: 1520 / 840;
-  max-height: 520px;
+  max-height: clamp(340px, 48vh, 490px);
   width: 100%;
   overflow: hidden;
   background: var(--bg-tint);
+}
+
+.hero-plate-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 1px rgba(22, 21, 28, 0.09);
 }
 
 .hero-plate-img {
@@ -389,7 +507,7 @@ select:focus-visible {
   text-align: right;
   font-family: var(--font-body);
   font-style: italic;
-  font-size: 0.94rem;
+  font-size: 0.92rem;
   color: var(--ink-3);
 }
 
@@ -402,7 +520,6 @@ select:focus-visible {
 .monograph-section--mission {
   padding-top: clamp(40px, 5vw, 64px);
 }
-
 
 .monograph-section--compact {
   padding-top: clamp(32px, 4.2vw, 52px);
@@ -427,7 +544,7 @@ select:focus-visible {
 
 .section-label {
   margin: 0;
-  padding-top: 8px;
+  padding-top: 9px;
   font-family: var(--font-body);
   font-size: var(--fs-xs);
   font-weight: 500;
@@ -444,13 +561,7 @@ select:focus-visible {
   line-height: 1.46;
   color: var(--ink-1);
   max-width: 44ch;
-}
-
-.mission-scope {
-  margin: 18px 0 0;
-  font-size: var(--fs-base);
-  color: var(--ink-2);
-  max-width: 64ch;
+  text-wrap: pretty;
 }
 
 .mission-links {
@@ -460,7 +571,7 @@ select:focus-visible {
   gap: 16px 32px;
 }
 
-/* ---------- Home Act 3: Selected Publications Plates ---------- */
+/* ---------- Home Act 3: Selected Publications Gallery Vitrines ---------- */
 
 .section-bar {
   display: flex;
@@ -481,18 +592,13 @@ select:focus-visible {
   line-height: 1.12;
   letter-spacing: -0.01em;
   color: var(--ink-1);
-}
-
-.section-subnote {
-  margin: 6px 0 0;
-  font-size: 0.94rem;
-  color: var(--ink-3);
+  text-wrap: balance;
 }
 
 .plates-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: clamp(32px, 3.8vw, 48px) clamp(20px, 2.6vw, 34px);
+  gap: clamp(32px, 3.8vw, 48px) clamp(20px, 2.6vw, 32px);
 }
 
 .plate-item {
@@ -504,26 +610,68 @@ select:focus-visible {
 .plate-stage {
   position: relative;
   aspect-ratio: 1 / 1;
-  background: transparent;
-  padding: 8px;
+  background: var(--bg-paper);
+  border: 1px solid rgba(228, 225, 216, 0.88);
+  padding: 28px 22px 20px;
   display: flex;
   align-items: center;
   justify-content: center;
+  transition: border-color 0.28s var(--ease-editorial), box-shadow 0.34s var(--ease-editorial), background-color 0.28s var(--ease-editorial);
+}
+
+.plate-index {
+  position: absolute;
+  top: 9px;
+  left: 11px;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--ink-3);
+  font-variant-numeric: lining-nums tabular-nums;
+  opacity: 0.78;
+}
+
+.plate-ext-cue {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  color: var(--ink-3);
+  opacity: 0;
+  transform: translate(-2px, 2px);
+  transition: opacity 0.24s var(--ease-editorial), transform 0.28s var(--ease-editorial), color 0.24s var(--ease-editorial);
+}
+
+.plate-ext-cue .link-arrow {
+  margin-left: 0;
+  opacity: 1;
 }
 
 .plate-stage img {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  transition: transform 0.3s ease;
+  transition: transform 0.38s var(--ease-editorial);
+}
+
+.plate-item:hover .plate-stage {
+  border-color: rgba(75, 46, 131, 0.34);
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(22, 21, 28, 0.05);
 }
 
 .plate-item:hover .plate-stage img {
-  transform: scale(1.035);
+  transform: scale(1.03);
+}
+
+.plate-item:hover .plate-ext-cue {
+  opacity: 1;
+  color: var(--uw-purple);
+  transform: translate(0, 0);
 }
 
 .plate-kicker {
-  margin-top: 12px;
+  margin-top: 13px;
   font-family: var(--font-body);
   font-size: 0.76rem;
   font-weight: 500;
@@ -545,6 +693,7 @@ select:focus-visible {
   font-family: var(--font-body);
   font-size: var(--fs-xs);
   color: var(--ink-3);
+  font-variant-numeric: lining-nums tabular-nums;
   margin-left: 6px;
 }
 
@@ -555,6 +704,8 @@ select:focus-visible {
   font-weight: 400;
   line-height: 1.48;
   color: var(--ink-1);
+  text-wrap: pretty;
+  transition: color 0.22s var(--ease-editorial);
 }
 
 .plate-item:hover .plate-title {
@@ -570,11 +721,8 @@ select:focus-visible {
   align-items: start;
 }
 
-.news-aside-note {
-  margin: 12px 0 22px;
-  font-size: 0.94rem;
-  color: var(--ink-2);
-  line-height: 1.62;
+.news-archive-link {
+  margin-top: 16px;
 }
 
 .chronicle-list {
@@ -590,7 +738,7 @@ select:focus-visible {
 
 .chronicle-row {
   display: grid;
-  grid-template-columns: 92px minmax(0, 1fr);
+  grid-template-columns: 96px minmax(0, 1fr);
   gap: 24px;
   padding: 20px 0;
   border-bottom: 1px solid var(--rule);
@@ -602,22 +750,23 @@ select:focus-visible {
   font-size: 0.86rem;
   font-weight: 500;
   color: var(--uw-gold-ink);
-  font-variant-numeric: tabular-nums;
+  font-variant-numeric: lining-nums tabular-nums;
 }
 
 .chronicle-cat {
   display: inline-block;
   margin-right: 10px;
   font-family: var(--font-body);
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 500;
   color: var(--ink-3);
 }
 
 .chronicle-cat::after {
-  content: " /";
-  margin-left: 6px;
-  color: var(--rule);
+  content: "\00b7";
+  margin-left: 8px;
+  color: var(--uw-gold);
+  font-weight: 600;
 }
 
 .chronicle-text {
@@ -626,6 +775,7 @@ select:focus-visible {
   font-size: var(--fs-base);
   line-height: 1.66;
   color: var(--ink-1);
+  text-wrap: pretty;
 }
 
 .chronicle-links {
@@ -636,10 +786,12 @@ select:focus-visible {
 }
 
 .chronicle-links a {
+  display: inline-flex;
+  align-items: center;
   font-family: var(--font-body);
   font-size: 0.86rem;
   font-weight: 500;
-  letter-spacing: 0.015em;
+  letter-spacing: 0.01em;
   color: var(--uw-purple);
   border-bottom: 1px solid rgba(75, 46, 131, 0.3);
   padding-bottom: 1px;
@@ -659,13 +811,14 @@ select:focus-visible {
   width: auto;
   object-fit: contain;
   border: 1px solid var(--rule);
+  box-shadow: 0 4px 16px rgba(22, 21, 28, 0.06);
 }
 
 .chronicle-figure figcaption {
   margin-top: 8px;
   font-family: var(--font-body);
   font-style: italic;
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   color: var(--ink-3);
 }
 
@@ -678,7 +831,7 @@ select:focus-visible {
    ========================================================================== */
 
 .sub-hero {
-  padding: clamp(36px, 5vw, 62px) 0 clamp(26px, 3.6vw, 40px);
+  padding: clamp(36px, 5vw, 60px) 0 clamp(26px, 3.6vw, 40px);
   border-bottom: 1px solid var(--rule);
 }
 
@@ -690,6 +843,7 @@ select:focus-visible {
   line-height: 1.05;
   letter-spacing: -0.015em;
   color: var(--ink-1);
+  text-wrap: balance;
 }
 
 .sub-lead {
@@ -699,16 +853,20 @@ select:focus-visible {
   font-weight: 400;
   color: var(--ink-2);
   line-height: 1.66;
+  text-wrap: pretty;
 }
 
 .sub-jump-nav {
   margin-top: 20px;
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 22px;
+  gap: 8px 24px;
 }
 
 .sub-jump-nav a {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
   font-family: var(--font-body);
   font-size: var(--fs-sm);
   color: var(--ink-2);
@@ -716,13 +874,23 @@ select:focus-visible {
   border-bottom: 1px solid transparent;
 }
 
+.jump-count {
+  font-size: 0.74rem;
+  color: var(--ink-3);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
 .sub-jump-nav a:hover {
   color: var(--uw-purple);
   border-bottom-color: var(--uw-purple);
 }
 
+.sub-jump-nav a:hover .jump-count {
+  color: var(--uw-purple);
+}
+
 /* ==========================================================================
-   TEAM PAGE - Studio Portraits + Group-Balanced Grids + Dignified Monograms
+   TEAM PAGE - Studio Portraits + Group-Balanced Grids + Architectural Plates
    ========================================================================== */
 
 .pi-spread {
@@ -734,14 +902,26 @@ select:focus-visible {
   border-bottom: 1px solid var(--rule);
 }
 
+.pi-portrait-frame {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--bg-tint);
+}
+
+.pi-portrait-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 1px rgba(22, 21, 28, 0.09);
+}
+
 .pi-portrait {
   width: 100%;
-  aspect-ratio: 4 / 5;
+  height: 100%;
   object-fit: cover;
   object-position: center 15%;
-  background: var(--bg-tint);
-  outline: 1px solid rgba(22, 21, 28, 0.08);
-  outline-offset: -1px;
 }
 
 .pi-heading {
@@ -751,6 +931,7 @@ select:focus-visible {
   font-weight: 500;
   line-height: 1.1;
   color: var(--ink-1);
+  text-wrap: balance;
 }
 
 .pi-role-list {
@@ -803,6 +984,7 @@ select:focus-visible {
   margin-top: 24px;
   display: flex;
   flex-wrap: wrap;
+  align-items: baseline;
   gap: 12px 26px;
 }
 
@@ -827,6 +1009,14 @@ select:focus-visible {
   font-size: clamp(1.6rem, 2.5vw, 2.05rem);
   font-weight: 500;
   color: var(--ink-1);
+  text-wrap: balance;
+}
+
+.roster-group-count {
+  font-family: var(--font-body);
+  font-size: var(--fs-xs);
+  color: var(--ink-3);
+  font-variant-numeric: lining-nums tabular-nums;
 }
 
 .portrait-grid {
@@ -837,12 +1027,12 @@ select:focus-visible {
 
 .portrait-grid--cols-3 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  max-width: 920px;
+  max-width: 815px;
 }
 
 .portrait-grid--cols-2 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  max-width: 600px;
+  max-width: 534px;
 }
 
 .person-editorial {
@@ -856,6 +1046,13 @@ select:focus-visible {
   overflow: hidden;
   background: var(--bg-tint);
   position: relative;
+}
+
+.person-photo-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
   box-shadow: inset 0 0 0 1px rgba(22, 21, 28, 0.085);
 }
 
@@ -863,7 +1060,7 @@ select:focus-visible {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.4s ease;
+  transition: transform 0.45s var(--ease-editorial);
 }
 
 /* White-background ID portraits blend seamlessly onto warm linen tint */
@@ -872,36 +1069,55 @@ select:focus-visible {
 }
 
 .person-editorial:hover .person-photo {
-  transform: scale(1.025);
+  transform: scale(1.028);
 }
 
-/* Dignified warm-linen architectural monogram plate for members awaiting portraits */
+/* Dignified warm-linen architectural bookplate for members without portraits */
 .person-monogram-plate {
+  position: relative;
   aspect-ratio: 4 / 4.6;
-  background: var(--bg-tint);
+  background: linear-gradient(180deg, #f6f4ee 0%, #f1efe8 100%);
   border: 1px solid var(--rule);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  padding: 20px;
+  gap: 12px;
+  padding: 24px;
   text-align: center;
+}
+
+.person-monogram-plate::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border: 1px solid rgba(155, 134, 84, 0.28);
+  pointer-events: none;
 }
 
 .person-monogram-letters {
   font-family: var(--font-serif);
-  font-size: 2.5rem;
+  font-size: 2.55rem;
   font-weight: 400;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
   color: var(--uw-gold-ink);
   line-height: 1;
 }
 
+.person-monogram-rule {
+  display: block;
+  width: 24px;
+  height: 1px;
+  background: var(--uw-gold);
+  opacity: 0.72;
+}
+
 .person-monogram-note {
   font-family: var(--font-body);
-  font-style: italic;
-  font-size: 0.9rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   color: var(--ink-3);
 }
 
@@ -918,16 +1134,18 @@ select:focus-visible {
 .person-role {
   margin: 5px 0 0;
   font-family: var(--font-body);
-  font-size: 0.84rem;
+  font-size: 0.86rem;
   font-weight: 400;
   color: var(--uw-purple);
-  line-height: 1.4;
+  line-height: 1.38;
 }
 
 .person-since {
-  display: inline-block;
+  margin: 2px 0 0;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
   color: var(--ink-3);
-  margin-left: 6px;
+  font-variant-numeric: lining-nums tabular-nums;
 }
 
 .person-edu {
@@ -982,10 +1200,11 @@ select:focus-visible {
 .alumni-detail {
   font-size: 0.94rem;
   color: var(--ink-2);
+  font-variant-numeric: lining-nums tabular-nums;
 }
 
 /* ==========================================================================
-   PUBLICATIONS PAGE - Title & Bibliography First + Framed Issue Cover Aside
+   PUBLICATIONS PAGE - Title & Bibliography First + Sticky Year Rail
    ========================================================================== */
 
 .pub-hero-spread {
@@ -1006,12 +1225,13 @@ select:focus-visible {
   height: 152px;
   width: auto;
   object-fit: contain;
-  box-shadow: 0 10px 24px rgba(22, 21, 28, 0.16);
-  transition: transform 0.25s ease;
+  box-shadow: 0 10px 26px rgba(22, 21, 28, 0.16);
+  transition: transform 0.3s var(--ease-editorial), box-shadow 0.3s var(--ease-editorial);
 }
 
 .pub-cover-aside:hover img {
-  transform: translateY(-2px);
+  transform: translateY(-3px);
+  box-shadow: 0 14px 32px rgba(22, 21, 28, 0.22);
 }
 
 .pub-cover-meta {
@@ -1060,22 +1280,31 @@ select:focus-visible {
 .inline-tabs {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 20px;
+  gap: 10px 24px;
   align-items: center;
 }
 
 .tab-btn {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
   border: 0;
   background: transparent;
   padding: 5px 0;
   font-family: var(--font-body);
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   font-weight: 400;
-  letter-spacing: 0.015em;
+  letter-spacing: 0.005em;
   color: var(--ink-3);
   border-bottom: 1.5px solid transparent;
   cursor: pointer;
-  transition: color 0.15s ease, border-color 0.15s ease;
+  transition: color 0.18s var(--ease-editorial), border-color 0.18s var(--ease-editorial);
+}
+
+.tab-count {
+  font-size: 0.74rem;
+  color: var(--ink-3);
+  font-variant-numeric: lining-nums tabular-nums;
 }
 
 .tab-btn:hover {
@@ -1088,26 +1317,32 @@ select:focus-visible {
   border-bottom-color: var(--uw-purple);
 }
 
+.tab-btn.active .tab-count {
+  color: var(--uw-purple);
+}
+
 .tab-toggle-btn {
-  border: 1px solid var(--input-border);
+  border: 0;
+  border-bottom: 1px solid var(--input-border);
   background: transparent;
-  padding: 4px 11px;
+  padding: 6px 2px;
   font-family: var(--font-body);
-  font-size: 0.84rem;
+  font-size: 0.94rem;
+  font-weight: 400;
   color: var(--ink-2);
   cursor: pointer;
-  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+  transition: color 0.18s var(--ease-editorial), border-color 0.18s var(--ease-editorial);
 }
 
 .tab-toggle-btn:hover {
-  border-color: var(--uw-purple);
+  border-bottom-color: var(--uw-purple);
   color: var(--uw-purple);
 }
 
 .tab-toggle-btn.active {
-  background: var(--uw-purple);
-  border-color: var(--uw-purple);
-  color: #ffffff;
+  border-bottom: 2px solid var(--uw-purple);
+  color: var(--uw-purple);
+  font-weight: 600;
 }
 
 .inline-search-group {
@@ -1122,10 +1357,11 @@ select:focus-visible {
   border-bottom: 1px solid var(--input-border);
   background: transparent;
   padding: 6px 2px;
-  width: 230px;
+  width: 248px;
   font-family: var(--font-body);
   font-size: 0.94rem;
   color: var(--ink-1);
+  transition: border-color 0.2s var(--ease-editorial);
 }
 
 .minimal-input:focus {
@@ -1146,8 +1382,9 @@ select:focus-visible {
 .pub-meta-count {
   font-family: var(--font-body);
   font-style: italic;
-  font-size: 0.98rem;
+  font-size: 0.96rem;
   color: var(--ink-3);
+  font-variant-numeric: lining-nums tabular-nums;
 }
 
 .empty-filter-state {
@@ -1164,10 +1401,10 @@ select:focus-visible {
   gap: 12px 20px;
 }
 
-/* Monograph Year Layout */
+/* Monograph Year Layout with Sticky Margin Rail */
 .pub-year-block {
   display: grid;
-  grid-template-columns: 104px minmax(0, 1fr);
+  grid-template-columns: 108px minmax(0, 1fr);
   gap: 10px 32px;
   padding-bottom: 32px;
   margin-bottom: 32px;
@@ -1178,15 +1415,30 @@ select:focus-visible {
   border-bottom: 0;
 }
 
+.pub-year-rail {
+  position: sticky;
+  top: 96px;
+  align-self: start;
+  padding-top: 10px;
+}
+
 .pub-year-num {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 2.05rem;
+  font-size: 2.08rem;
   font-weight: 500;
-  line-height: 1.1;
+  line-height: 1.05;
   color: var(--uw-purple);
   font-variant-numeric: lining-nums tabular-nums;
-  padding-top: 10px;
+}
+
+.pub-year-count {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--font-body);
+  font-size: 0.76rem;
+  color: var(--ink-3);
+  font-variant-numeric: lining-nums tabular-nums;
 }
 
 .bib-list {
@@ -1199,8 +1451,15 @@ select:focus-visible {
   display: grid;
   grid-template-columns: 34px minmax(0, 1fr);
   gap: 10px;
-  padding: 15px 0;
-  border-bottom: 1px solid rgba(228, 225, 216, 0.72);
+  padding: 15px 0 15px 12px;
+  margin-left: -14px;
+  border-left: 2px solid transparent;
+  border-bottom: 1px solid var(--rule-subtle);
+  transition: border-left-color 0.24s var(--ease-editorial);
+}
+
+.bib-entry:hover {
+  border-left-color: var(--uw-gold);
 }
 
 .bib-entry:first-child {
@@ -1215,8 +1474,13 @@ select:focus-visible {
   font-family: var(--font-body);
   font-size: 0.84rem;
   color: var(--ink-3);
-  font-variant-numeric: tabular-nums;
+  font-variant-numeric: lining-nums tabular-nums;
   padding-top: 3px;
+  transition: color 0.22s var(--ease-editorial);
+}
+
+.bib-entry:hover .bib-num {
+  color: var(--uw-purple);
 }
 
 .bib-title {
@@ -1226,6 +1490,7 @@ select:focus-visible {
   font-weight: 600;
   line-height: 1.42;
   color: var(--ink-1);
+  text-wrap: pretty;
 }
 
 .bib-title a:hover {
@@ -1259,20 +1524,16 @@ select:focus-visible {
   color: var(--ink-1);
 }
 
-.bib-type-note {
-  font-family: var(--font-body);
-  font-size: 0.8rem;
-  color: var(--ink-3);
-}
-
 .bib-text-link {
+  display: inline-flex;
+  align-items: center;
   border: 0;
   background: transparent;
   padding: 2px 0;
   font-family: var(--font-body);
   font-size: 0.85rem;
   font-weight: 500;
-  letter-spacing: 0.015em;
+  letter-spacing: 0.01em;
   color: var(--uw-purple);
   cursor: pointer;
   border-bottom: 1px solid transparent;
@@ -1283,6 +1544,8 @@ select:focus-visible {
 }
 
 .bib-press-link {
+  display: inline-flex;
+  align-items: center;
   font-family: var(--font-body);
   font-size: 0.84rem;
   font-weight: 500;
@@ -1295,7 +1558,7 @@ select:focus-visible {
 }
 
 /* ==========================================================================
-   GALLERY PAGE - Aligned Curatorial Exhibition Layout
+   GALLERY PAGE - Aligned Curatorial Exhibition Layout + Sticky Date Rail
    ========================================================================== */
 
 .album-block {
@@ -1305,6 +1568,7 @@ select:focus-visible {
   grid-template-columns: 152px minmax(0, 1fr);
   gap: 12px 32px;
   align-items: start;
+  scroll-margin-top: 96px;
 }
 
 .album-block:last-child {
@@ -1312,6 +1576,8 @@ select:focus-visible {
 }
 
 .album-date {
+  position: sticky;
+  top: 100px;
   font-family: var(--font-body);
   font-size: var(--fs-xs);
   font-weight: 500;
@@ -1319,6 +1585,7 @@ select:focus-visible {
   text-transform: uppercase;
   color: var(--uw-gold-ink);
   padding-top: 8px;
+  font-variant-numeric: lining-nums tabular-nums;
 }
 
 .album-title {
@@ -1328,6 +1595,7 @@ select:focus-visible {
   font-weight: 500;
   line-height: 1.15;
   color: var(--ink-1);
+  text-wrap: balance;
 }
 
 .album-desc {
@@ -1335,6 +1603,7 @@ select:focus-visible {
   max-width: 64ch;
   font-size: 0.97rem;
   color: var(--ink-2);
+  text-wrap: pretty;
 }
 
 .album-ext-link {
@@ -1361,6 +1630,7 @@ select:focus-visible {
 }
 
 .album-trigger {
+  position: relative;
   display: block;
   width: 100%;
   padding: 0;
@@ -1371,22 +1641,52 @@ select:focus-visible {
   aspect-ratio: 4 / 3;
 }
 
+.album-trigger::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 1px rgba(22, 21, 28, 0.085);
+}
+
 .album-trigger img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.4s ease;
+  transition: transform 0.45s var(--ease-editorial);
+}
+
+.album-zoom-cue {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(20, 19, 27, 0.72);
+  color: #f5f3ef;
+  opacity: 0;
+  transform: translateY(3px);
+  transition: opacity 0.24s var(--ease-editorial), transform 0.24s var(--ease-editorial);
 }
 
 .album-trigger:hover img {
   transform: scale(1.03);
 }
 
+.album-trigger:hover .album-zoom-cue,
+.album-trigger:focus-visible .album-zoom-cue {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 .album-fig figcaption {
   margin-top: 9px;
   font-family: var(--font-body);
   font-style: italic;
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   color: var(--ink-3);
 }
 
@@ -1403,7 +1703,7 @@ select:focus-visible {
 
 .join-sidebar {
   position: sticky;
-  top: 104px;
+  top: 100px;
 }
 
 .join-sidebar-block {
@@ -1435,6 +1735,10 @@ select:focus-visible {
   line-height: 1.62;
 }
 
+.join-sidebar p.join-sidebar-action {
+  margin-top: 12px;
+}
+
 .join-sidebar-photo {
   margin: 0;
 }
@@ -1445,6 +1749,8 @@ select:focus-visible {
   object-fit: cover;
   object-position: 50% 24%;
   background: var(--bg-tint);
+  outline: 1px solid rgba(22, 21, 28, 0.085);
+  outline-offset: -1px;
 }
 
 .join-sidebar-photo figcaption {
@@ -1483,6 +1789,7 @@ select:focus-visible {
   font-weight: 500;
   line-height: 1.15;
   color: var(--ink-1);
+  text-wrap: balance;
 }
 
 .join-essay-section p {
@@ -1491,6 +1798,7 @@ select:focus-visible {
   font-size: var(--fs-base);
   color: var(--ink-2);
   line-height: 1.7;
+  text-wrap: pretty;
 }
 
 .join-essay-links {
@@ -1500,6 +1808,10 @@ select:focus-visible {
   gap: 12px 28px;
 }
 
+.not-found-action {
+  margin-top: 24px;
+}
+
 /* ==========================================================================
    MODALS (BibTeX & Lightbox)
    ========================================================================== */
@@ -1507,7 +1819,7 @@ select:focus-visible {
 dialog.modal {
   border: 1px solid var(--rule);
   padding: 0;
-  max-width: 660px;
+  max-width: 680px;
   width: calc(100% - 32px);
   background: var(--bg-paper);
   box-shadow: 0 28px 64px rgba(15, 14, 22, 0.28);
@@ -1515,6 +1827,7 @@ dialog.modal {
 
 dialog.modal::backdrop {
   background: rgba(15, 14, 22, 0.62);
+  backdrop-filter: blur(4px);
 }
 
 .modal-header {
@@ -1550,34 +1863,49 @@ dialog.modal::backdrop {
   padding: 16px;
   background: var(--bg-tint);
   border: 1px solid var(--rule);
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
-  line-height: 1.55;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-variant-numeric: lining-nums tabular-nums;
+  line-height: 1.62;
   overflow-x: auto;
-  white-space: pre;
+  white-space: pre-wrap;
+  word-break: break-word;
   color: var(--ink-1);
 }
 
 .modal-footer {
   display: flex;
   justify-content: flex-end;
-  gap: 12px;
+  flex-wrap: wrap;
+  gap: 10px;
   padding: 14px 24px 20px;
 }
 
 .modal-action {
   border: 1px solid var(--input-border);
   background: transparent;
-  padding: 8px 18px;
+  padding: 8px 16px;
   font-family: var(--font-body);
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   cursor: pointer;
   color: var(--ink-1);
+  transition: border-color 0.2s var(--ease-editorial), color 0.2s var(--ease-editorial), background-color 0.2s var(--ease-editorial);
+}
+
+.modal-action:hover {
+  border-color: var(--uw-purple);
+  color: var(--uw-purple);
 }
 
 .modal-action--primary {
   background: var(--uw-purple);
   border-color: var(--uw-purple);
+  color: #ffffff;
+}
+
+.modal-action--primary:hover {
+  background: var(--uw-purple-deep);
+  border-color: var(--uw-purple-deep);
   color: #ffffff;
 }
 
@@ -1592,10 +1920,12 @@ dialog.lightbox {
 
 dialog.lightbox::backdrop {
   background: rgba(12, 11, 16, 0.92);
+  backdrop-filter: blur(4px);
 }
 
 .lightbox-wrap {
   background: var(--bg-obsidian);
+  border: 1px solid rgba(245, 243, 239, 0.12);
 }
 
 .lightbox-wrap img {
@@ -1607,14 +1937,15 @@ dialog.lightbox::backdrop {
 
 .lightbox-bar {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 16px;
+  gap: 8px 16px;
   padding: 13px 20px;
   color: var(--ink-on-dark);
   font-family: var(--font-body);
   font-style: italic;
-  font-size: 1rem;
+  font-size: 0.98rem;
 }
 
 .lightbox-controls {
@@ -1629,6 +1960,7 @@ dialog.lightbox::backdrop {
   font-family: var(--font-body);
   font-size: var(--fs-xs);
   color: var(--ink-on-dark-muted);
+  font-variant-numeric: lining-nums tabular-nums;
 }
 
 .lightbox-btn {
@@ -1646,12 +1978,13 @@ dialog.lightbox::backdrop {
 }
 
 /* ==========================================================================
-   DEEP OBSIDIAN FOOTER (Institutional Authority)
+   DEEP OBSIDIAN FOOTER (Institutional Authority & Colophon)
    ========================================================================== */
 
 .site-footer {
   background: var(--bg-obsidian);
   color: var(--ink-on-dark);
+  border-top: 1px solid rgba(203, 183, 132, 0.28);
   padding: clamp(52px, 6.5vw, 78px) 0 34px;
 }
 
@@ -1676,10 +2009,9 @@ dialog.lightbox::backdrop {
 
 .footer-brand-title {
   font-family: var(--font-body);
-  font-size: 0.94rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.005em;
   color: #ffffff;
 }
 
@@ -1704,6 +2036,21 @@ dialog.lightbox::backdrop {
   margin-top: 10px;
 }
 
+.footer-inline-link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 6px;
+  color: var(--uw-gold-light);
+  font-size: 0.86rem;
+  border-bottom: 1px solid rgba(203, 183, 132, 0.32);
+  padding-bottom: 1px;
+}
+
+.footer-inline-link:hover {
+  color: #ffffff;
+  border-bottom-color: #ffffff;
+}
+
 .footer-list {
   list-style: none;
   margin: 0;
@@ -1715,6 +2062,8 @@ dialog.lightbox::backdrop {
 }
 
 .footer-list a {
+  display: inline-flex;
+  align-items: center;
   color: var(--ink-on-dark-muted);
 }
 
@@ -1728,12 +2077,29 @@ dialog.lightbox::backdrop {
   border-top: 1px solid var(--rule-dark);
   display: flex;
   justify-content: space-between;
+  align-items: baseline;
   flex-wrap: wrap;
   gap: 10px 24px;
   font-family: var(--font-body);
   font-size: var(--fs-xs);
-  letter-spacing: 0.04em;
-  color: rgba(245, 243, 239, 0.56);
+  letter-spacing: 0.03em;
+  color: rgba(245, 243, 239, 0.62);
+}
+
+.footer-bottom-right {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 20px;
+}
+
+.footer-top-link {
+  display: inline-flex;
+  align-items: center;
+  color: var(--uw-gold-light);
+}
+
+.footer-top-link:hover {
+  color: #ffffff;
 }
 
 /* ==========================================================================
@@ -1758,6 +2124,7 @@ dialog.lightbox::backdrop {
     gap: 10px;
   }
   .album-date {
+    position: static;
     padding-top: 0;
   }
 }
@@ -1781,6 +2148,22 @@ dialog.lightbox::backdrop {
   .pub-cover-aside {
     display: none;
   }
+  .pub-year-rail {
+    position: static;
+    padding-top: 0;
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 4px;
+  }
+  .pub-year-count {
+    margin-top: 0;
+  }
+  .bib-entry {
+    margin-left: 0;
+    padding-left: 0;
+    border-left: 0;
+  }
   .hero-aside-meta {
     align-items: flex-start;
     text-align: left;
@@ -1789,15 +2172,15 @@ dialog.lightbox::backdrop {
   .join-sidebar {
     position: static;
   }
-  .pi-portrait {
+  .pi-portrait-frame {
     max-width: 100%;
   }
   .pi-meta-grid {
     grid-template-columns: 1fr;
   }
-  .pub-year-num {
-    padding-top: 0;
-    margin-bottom: 6px;
+  .minimal-input,
+  .minimal-select {
+    font-size: 1rem;
   }
   .album-photos,
   .album-photos--count-2 {
@@ -1809,8 +2192,24 @@ dialog.lightbox::backdrop {
   .hero-headline {
     line-height: 1.09;
   }
-  .hero-kicker-sep {
+  .hero-kicker-sep,
+  .brand-divider,
+  .brand-sub {
     display: none;
+  }
+  .inline-tabs {
+    gap: 2px 14px;
+  }
+  .sub-jump-nav {
+    gap: 0 20px;
+  }
+  .sub-jump-nav a {
+    min-height: 44px;
+    align-items: center;
+    padding: 8px 0;
+  }
+  .pi-portrait-frame {
+    max-width: 240px;
   }
   .hero-plate-frame {
     aspect-ratio: 4 / 3;
@@ -1823,7 +2222,7 @@ dialog.lightbox::backdrop {
     gap: 24px 16px;
   }
   .plate-stage {
-    padding: 2px;
+    padding: 18px 10px 10px;
   }
   .portrait-grid,
   .portrait-grid--cols-3,
@@ -1840,9 +2239,6 @@ dialog.lightbox::backdrop {
     grid-template-columns: 1fr;
     gap: 4px;
   }
-  .brand-sub {
-    display: none;
-  }
   .minimal-input {
     width: 100%;
   }
@@ -1858,5 +2254,80 @@ dialog.lightbox::backdrop {
   *, *::before, *::after {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
+  }
+}
+
+/* ==========================================================================
+   SWISS MONOGRAPH PRINT STYLESHEET (Clean Academic PDF / Tenure / PM Print)
+   ========================================================================== */
+
+@media print {
+  @page {
+    margin: 0.7in;
+  }
+  body {
+    background: #ffffff;
+    color: #111111;
+    font-size: 10.5pt;
+    line-height: 1.48;
+  }
+  .site-header,
+  .site-footer,
+  .skip-link,
+  .inline-tabs,
+  .tab-toggle-btn,
+  .minimal-input,
+  .minimal-select,
+  .sub-jump-nav,
+  .micro-copy-btn,
+  .album-zoom-cue,
+  .plate-ext-cue,
+  dialog {
+    display: none !important;
+  }
+  .inline-toolbar {
+    border: 0;
+    padding: 0;
+    margin: 0 0 12pt;
+  }
+  .print-masthead {
+    display: block;
+    margin: 0 0 14pt;
+    padding-bottom: 6pt;
+    border-bottom: 1pt solid #111111;
+    font-size: 8.5pt;
+    letter-spacing: 0.04em;
+    color: #444444;
+  }
+  .container {
+    max-width: none;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .sub-hero,
+  .monograph-section {
+    padding: 10pt 0;
+    border: 0;
+    background: transparent;
+  }
+  .pub-year-rail,
+  .album-date,
+  .join-sidebar {
+    position: static;
+  }
+  .bib-entry,
+  .person-editorial,
+  .chronicle-row,
+  .join-essay-section {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .bib-text-link,
+  .bib-press-link {
+    display: none;
+  }
+  a {
+    color: #111111;
+    border-bottom: 0 !important;
   }
 }

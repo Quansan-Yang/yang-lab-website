@@ -62,6 +62,7 @@
           "status": "incoming",
           "photo": null,
           "initials": "FL",
+          "plateSubtitle": "Joining 2027",
           "education": [
             "Ph.D., ETH Zurich"
           ],
@@ -155,6 +156,7 @@
           "status": "active",
           "photo": null,
           "initials": "JK",
+          "plateSubtitle": "M.S. · UW MSE",
           "education": [
             "Materials Science & Engineering, University of Washington"
           ],
@@ -187,6 +189,7 @@
           "status": "active",
           "photo": null,
           "initials": "MT",
+          "plateSubtitle": "B.S. · UW MSE",
           "education": [
             "B.S. Student, Materials Science & Engineering, University of Washington"
           ],
@@ -223,6 +226,7 @@
           "status": "active",
           "photo": null,
           "initials": "JH",
+          "plateSubtitle": "B.S. · UW MSE",
           "education": [
             "B.S. Student, Materials Science & Engineering, University of Washington"
           ],
@@ -235,6 +239,7 @@
           "status": "active",
           "photo": null,
           "initials": "CS",
+          "plateSubtitle": "B.S. · UW MSE",
           "education": [
             "B.S. Student, Materials Science & Engineering, University of Washington"
           ],
@@ -247,6 +252,7 @@
           "status": "active",
           "photo": null,
           "initials": "YC",
+          "plateSubtitle": "University of Washington",
           "education": [
             "Undergraduate Student, University of Washington"
           ],

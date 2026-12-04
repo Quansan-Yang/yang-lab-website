@@ -12,6 +12,9 @@
   "heroMission": "We are developing new molecules, materials, and devices with ground-truth knowledge, and then integrating them to answer these questions in biology and beyond. We are also educating and mentoring students to become the next-generation leaders in their own fields.",
   "heroImage": "assets/images/group-may-2026-hero.jpg",
   "heroImageCaption": "The Yang Lab at NanoES, University of Washington (May 2026).",
+  "ogImage": "assets/images/og-yang-lab.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630,
   "addressLines": [
     "NanoES 393, 3946 W Stevens Way NE",
     "Seattle, WA 98195, United States"
@@ -23,7 +26,8 @@
     "twitter": "https://twitter.com/QuansanYang",
     "uwMse": "https://mse.washington.edu/",
     "uwMseAdmissions": "https://mse.washington.edu/admission/phd",
-    "uwMolesAdmissions": "https://www.moles.washington.edu/landing/phd/"
+    "uwMolesAdmissions": "https://www.moles.washington.edu/landing/phd/",
+    "nanoesMap": "https://maps.google.com/?q=Nanoengineering+and+Sciences+Building,+3946+W+Stevens+Way+NE,+Seattle,+WA+98195"
   },
   "nav": [
     { "label": "Home", "href": "/", "id": "home" },
