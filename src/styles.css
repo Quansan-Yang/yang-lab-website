@@ -629,7 +629,7 @@ select:focus-visible {
   font-weight: 500;
   line-height: 1.46;
   color: var(--ink-1);
-  max-width: 44ch;
+  max-width: 50ch;
   text-wrap: pretty;
 }
 
@@ -840,7 +840,6 @@ select:focus-visible {
 
 .chronicle-text {
   margin: 0;
-  max-width: 68ch;
   font-size: var(--fs-base);
   line-height: 1.66;
   color: var(--ink-1);
@@ -1252,12 +1251,11 @@ select:focus-visible {
   list-style: none;
   margin: 0;
   padding: 0;
-  max-width: 820px;
 }
 
 .alumni-item {
   display: grid;
-  grid-template-columns: 230px minmax(0, 1fr);
+  grid-template-columns: 260px minmax(0, 1fr);
   align-items: baseline;
   gap: 4px 28px;
   padding: 13px 0;
@@ -1681,7 +1679,7 @@ select:focus-visible {
 
 .album-desc {
   margin: 10px 0 0;
-  max-width: 64ch;
+  max-width: 82ch;
   font-size: 0.97rem;
   color: var(--ink-2);
   text-wrap: pretty;
@@ -1875,7 +1873,6 @@ select:focus-visible {
 
 .join-essay-section p {
   margin: 0 0 12px;
-  max-width: 64ch;
   font-size: var(--fs-base);
   color: var(--ink-2);
   line-height: 1.7;
