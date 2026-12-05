@@ -3,8 +3,13 @@
     "date": "Nov 2026",
     "year": 2026,
     "category": "Awards",
-    "text": "Prof. Yang was named a Washington Research Foundation - Ronald S. Howell Distinguished Faculty Fellow at the University of Washington.",
-    "links": []
+    "text": "Prof. Yang was named a Washington Research Foundation - Ronald S. Howell Distinguished Faculty Fellow at the University of Washington. Established by a special, one-time WRF endowment honoring longtime CEO Ron Howell, the fellowship supports a select cohort of early-career UW faculty in neuroscience and STEM fields whose research and teaching exemplify a commitment to diversity, equity, and inclusion.",
+    "links": [
+      {
+        "label": "WRF Fellowship Overview",
+        "href": "https://www.wrfseattle.org/grants/building-the-innovation-ecosystem/"
+      }
+    ]
   },
   {
     "date": "Oct 2026",
