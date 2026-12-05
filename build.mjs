@@ -261,9 +261,8 @@ const renderLayout = ({ pageId, title, description, canonicalPath, content }) =>
   <link rel="apple-touch-icon" href="${urlPath("assets/apple-touch-icon.png")}" />
   <link rel="manifest" href="${urlPath("assets/site.webmanifest")}" />
   <link rel="alternate" type="application/rss+xml" title="${esc(site.labName)} News" href="${urlPath("/feed.xml")}" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="preload" href="${urlPath("assets/fonts/cormorant-garamond-latin.woff2")}" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="${urlPath("assets/fonts/source-sans-3-latin.woff2")}" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="${urlPath("assets/styles.css")}" />${orgJsonLd}
 </head>
 <body>
@@ -663,10 +662,12 @@ const buildPublications = () => {
               <p class="bib-authors">${formatAuthors(p.authors)}</p>
               <div class="bib-meta-line">
                 <span class="bib-venue">${esc(p.venue)}, ${p.year}</span>
-                <a class="bib-text-link" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${linkLabel}${ICON_ARROW_EXT}</a>
-                <button class="bib-text-link" type="button" data-bibtex="${esc(bib)}" data-bibkey="${esc(
+                <span class="bib-actions">
+                  <a class="bib-text-link" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${linkLabel}${ICON_ARROW_EXT}</a>
+                  <button class="bib-text-link" type="button" data-bibtex="${esc(bib)}" data-bibkey="${esc(
             bibKey
           )}" data-plain-cite="${esc(plainCite)}">BibTeX</button>
+                </span>
                 ${pressHtml}
               </div>
             </div>
@@ -1084,6 +1085,13 @@ for (const rootAsset of ["favicon.svg", "apple-touch-icon.png", "site.webmanifes
     fs.copyFileSync(srcA, path.join(TMP_DIST, "assets", rootAsset));
   }
 }
+const fontsSrcDir = path.join(ASSETS_DIR, "fonts");
+if (fs.existsSync(fontsSrcDir)) {
+  fs.mkdirSync(path.join(TMP_DIST, "assets/fonts"), { recursive: true });
+  for (const fontFile of fs.readdirSync(fontsSrcDir).filter((f) => f.endsWith(".woff2"))) {
+    fs.copyFileSync(path.join(fontsSrcDir, fontFile), path.join(TMP_DIST, "assets/fonts", fontFile));
+  }
+}
 
 const writePage = (relPath, html) => {
   const full = path.join(TMP_DIST, relPath);
@@ -1168,6 +1176,7 @@ for (const filePath of walkFiles(TMP_DIST).filter((f) =>
   const txt = fs.readFileSync(filePath, "utf8");
   if (NON_ASCII_DASH.test(txt)) violations.push(`${rel}: contains non-ASCII dash or dash entity`);
   if (/mailto:[^"']*mit\.edu/i.test(txt)) violations.push(`${rel}: contains legacy mit.edu mailto`);
+  if (/fonts\.(?:googleapis|gstatic)\.com/i.test(txt)) violations.push(`${rel}: contains external Google Fonts dependency`);
   // Verify every content <img> in main HTML has explicit width & height (zero-CLS gate)
   if (rel.endsWith(".html") && !rel.startsWith("team-3") && !rel.startsWith("media") && !rel.startsWith("about-1") && !rel.startsWith("contact-3")) {
     const imgTags = txt.match(/<img\b[^>]*>/gi) || [];

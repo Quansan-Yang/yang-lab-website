@@ -3,7 +3,68 @@
    Editorial academic monograph crafted from a 621-institute & lab survey:
    optical typography, calm natural-case masthead, architectural framing,
    micro-interaction restraint, WCAG 2.1 AA contrast, and Swiss print view.
+   Self-hosted variable WOFF2 fonts (zero external third-party requests).
    ========================================================================== */
+
+/* Cormorant Garamond 400-500 (latin-ext) */
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url("fonts/cormorant-garamond-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* Cormorant Garamond 400-500 (latin) */
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url("fonts/cormorant-garamond-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Source Sans 3 400-600 (latin-ext) */
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("fonts/source-sans-3-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* Source Sans 3 400-600 (latin) */
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("fonts/source-sans-3-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Source Sans 3 400 italic (latin-ext) */
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/source-sans-3-italic-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* Source Sans 3 400 italic (latin) */
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/source-sans-3-italic-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 
 :root {
   --bg-paper: #fcfbf9;
@@ -368,7 +429,8 @@ select:focus-visible {
   display: none;
   background: var(--bg-paper);
   border-top: 1px solid var(--rule);
-  padding: 12px 24px 24px;
+  padding: 12px 24px 20px;
+  box-shadow: 0 12px 30px rgba(22, 21, 28, 0.08);
 }
 
 @media (max-width: 840px) {
@@ -383,6 +445,10 @@ select:focus-visible {
   font-size: 0.98rem;
   color: var(--ink-1);
   border-bottom: 1px solid var(--rule);
+}
+
+.mobile-drawer .nav-link:last-child {
+  border-bottom: 0;
 }
 
 .mobile-drawer .nav-link[aria-current="page"] {
@@ -480,8 +546,8 @@ select:focus-visible {
 
 .hero-plate-frame {
   position: relative;
-  aspect-ratio: 1520 / 840;
-  max-height: clamp(340px, 48vh, 490px);
+  aspect-ratio: 1288 / 772;
+  max-height: clamp(380px, 56vh, 550px);
   width: 100%;
   overflow: hidden;
   background: var(--bg-tint);
@@ -499,7 +565,7 @@ select:focus-visible {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 44%;
+  object-position: 50% 34%;
 }
 
 .hero-plate-caption {
@@ -1017,6 +1083,8 @@ select:focus-visible {
   font-size: var(--fs-xs);
   color: var(--ink-3);
   font-variant-numeric: lining-nums tabular-nums;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .portrait-grid {
@@ -1521,6 +1589,13 @@ select:focus-visible {
   font-style: italic;
   font-size: 0.93rem;
   color: var(--ink-1);
+}
+
+.bib-actions {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 14px;
+  white-space: nowrap;
 }
 
 .bib-text-link {
@@ -2170,6 +2245,8 @@ dialog.lightbox::backdrop {
   }
   .join-sidebar {
     position: static;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--rule);
   }
   .pi-portrait-frame {
     max-width: 100%;
@@ -2188,6 +2265,13 @@ dialog.lightbox::backdrop {
 }
 
 @media (max-width: 560px) {
+  .editorial-hero {
+    padding-top: 18px;
+  }
+  .hero-intro-bar {
+    padding-bottom: 14px;
+    gap: 8px 24px;
+  }
   .hero-headline {
     line-height: 1.09;
   }
@@ -2196,8 +2280,32 @@ dialog.lightbox::backdrop {
   .brand-sub {
     display: none;
   }
+  .hero-plate {
+    margin-top: 14px;
+  }
+  .hero-plate-frame {
+    aspect-ratio: 16 / 10;
+  }
+  .hero-plate-img {
+    object-position: 50% 38%;
+  }
+  .hero-plate-caption {
+    text-align: left;
+  }
+  .monograph-section--mission {
+    padding-top: 28px;
+  }
+  .mission-spread {
+    gap: 12px;
+  }
+  .inline-toolbar {
+    margin-bottom: 22px;
+  }
   .inline-tabs {
     gap: 2px 14px;
+  }
+  .inline-search-group {
+    gap: 12px 16px;
   }
   .sub-jump-nav {
     gap: 0 20px;
@@ -2208,13 +2316,18 @@ dialog.lightbox::backdrop {
     padding: 8px 0;
   }
   .pi-portrait-frame {
-    max-width: 240px;
+    max-width: 260px;
   }
-  .hero-plate-frame {
-    aspect-ratio: 4 / 3;
+  .person-monogram-plate {
+    padding: 16px;
+    gap: 10px;
   }
-  .hero-plate-caption {
-    text-align: left;
+  .person-monogram-letters {
+    font-size: 2.15rem;
+  }
+  .bib-entry {
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 8px;
   }
   .plates-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2244,6 +2357,28 @@ dialog.lightbox::backdrop {
   }
   .tab-btn {
     padding: 8px 0;
+  }
+  .modal-header,
+  .modal-body {
+    padding: 16px 18px;
+  }
+  .modal-footer {
+    padding: 12px 18px 18px;
+  }
+  .modal-close {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .lightbox-bar {
+    padding: 12px 14px;
+    font-size: 0.9rem;
+  }
+  .lightbox-btn {
+    min-height: 36px;
+    padding: 6px 8px;
   }
 }
 
@@ -2314,6 +2449,8 @@ dialog.lightbox::backdrop {
   .album-date,
   .join-sidebar {
     position: static;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--rule);
   }
   .bib-entry,
   .person-editorial,
