@@ -45,6 +45,18 @@ const xmlEsc = (str = "") =>
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&apos;");
 
+const fileHash8 = (absPath) =>
+  fs.existsSync(absPath)
+    ? crypto.createHash("sha256").update(fs.readFileSync(absPath)).digest("hex").slice(0, 8)
+    : "";
+
+const CSS_VER = fileHash8(path.join(SRC_DIR, "styles.css"));
+const JS_VER = fileHash8(path.join(SRC_DIR, "app.js"));
+const assetImgUrl = (relPath) => {
+  const h = fileHash8(path.join(__dirname, relPath));
+  return h ? `${urlPath(relPath)}?v=${h}` : urlPath(relPath);
+};
+
 const urlPath = (p) => {
   if (!p) return BASE || "/";
   if (/^https?:\/\/|^mailto:/i.test(p)) return p;
@@ -263,7 +275,7 @@ const renderLayout = ({ pageId, title, description, canonicalPath, content }) =>
   <link rel="alternate" type="application/rss+xml" title="${esc(site.labName)} News" href="${urlPath("/feed.xml")}" />
   <link rel="preload" href="${urlPath("assets/fonts/cormorant-garamond-latin.woff2")}" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="${urlPath("assets/fonts/source-sans-3-latin.woff2")}" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="${urlPath("assets/styles.css")}" />${orgJsonLd}
+  <link rel="stylesheet" href="${urlPath("assets/styles.css")}?v=${CSS_VER}" />${orgJsonLd}
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -341,7 +353,7 @@ const renderLayout = ({ pageId, title, description, canonicalPath, content }) =>
     </div>
   </footer>
 
-  <script src="${urlPath("assets/app.js")}" defer></script>
+  <script src="${urlPath("assets/app.js")}?v=${JS_VER}" defer></script>
 </body>
 </html>
 `;
@@ -405,7 +417,7 @@ const buildHome = () => {
       </div>
       <figure class="hero-plate">
         <div class="hero-plate-frame">
-          <img class="hero-plate-img" src="${urlPath(site.heroImage)}" alt="${esc(site.heroImageCaption)}"${dimAttrs(site.heroImage)} fetchpriority="high" decoding="sync" />
+          <img class="hero-plate-img" src="${assetImgUrl(site.heroImage)}" alt="${esc(site.heroImageCaption)}"${dimAttrs(site.heroImage)} fetchpriority="high" decoding="sync" />
         </div>
         <figcaption class="hero-plate-caption">${esc(site.heroImageCaption)}</figcaption>
       </figure>
@@ -576,7 +588,7 @@ const buildTeam = () => {
     <div class="container">
       <article class="pi-spread">
         <div class="pi-portrait-frame">
-          <img class="pi-portrait" src="${urlPath(pi.photo)}" alt="${esc(pi.name)}"${dimAttrs(pi.photo)} fetchpriority="high" decoding="sync" />
+          <img class="pi-portrait" src="${assetImgUrl(pi.photo)}" alt="${esc(pi.name)}"${dimAttrs(pi.photo)} fetchpriority="high" decoding="sync" />
         </div>
         <div>
           <h2 class="pi-heading">${esc(pi.name)}</h2>

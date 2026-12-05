@@ -843,7 +843,6 @@ select:focus-visible {
   font-size: var(--fs-base);
   line-height: 1.66;
   color: var(--ink-1);
-  text-wrap: pretty;
 }
 
 .chronicle-links {
