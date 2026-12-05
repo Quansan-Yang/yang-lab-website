@@ -4,6 +4,10 @@
   "institution": "University of Washington",
   "department": "Materials Science & Engineering",
   "institutes": "Institute for Nano-Engineered Systems (NanoES) & Molecular Engineering and Sciences Institute (MolES)",
+  "institutesLines": [
+    "Institute for Nano-Engineered Systems (NanoES)",
+    "Molecular Engineering and Sciences Institute (MolES)"
+  ],
   "domain": "https://www.quansanyang.com",
   "titleSuffix": "The Yang Lab | University of Washington",
   "metaDescription": "The Yang Lab in Materials Science & Engineering at the University of Washington develops new molecules, materials, and devices with ground-truth knowledge to answer fundamental questions in biology and beyond.",

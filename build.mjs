@@ -305,7 +305,7 @@ const renderLayout = ({ pageId, title, description, canonicalPath, content }) =>
             <img src="${urlPath("assets/images/uw-logo.png")}" alt="University of Washington" width="34" height="24" loading="lazy" decoding="async" />
             <span class="footer-brand-title">${esc(site.labName)}</span>
           </div>
-          <p class="footer-copy">${esc(site.department)}<br />${esc(site.institutes)}<br />${esc(site.institution)}</p>
+          <p class="footer-copy">${esc(site.department)}<br />${(site.institutesLines || [site.institutes]).map(esc).join("<br />")}<br />${esc(site.institution)}</p>
           <p class="footer-copy">${site.addressLines.map(esc).join("<br />")}${
             site.links.nanoesMap
               ? `<br /><a class="footer-inline-link" href="${esc(site.links.nanoesMap)}" target="_blank" rel="noopener noreferrer">NanoES Building Map${ICON_ARROW_EXT}</a>`
@@ -399,7 +399,7 @@ const buildHome = () => {
           <h1 class="hero-headline">${esc(site.heroHeadline)}</h1>
         </div>
         <div class="hero-aside-meta">
-          <p class="hero-subline">${esc(site.institutes)}</p>
+          <p class="hero-subline">${(site.institutesLines || [site.institutes]).map((l) => `<span class="hero-subline-row">${esc(l)}</span>`).join("")}</p>
           <span class="hero-location">Seattle, Washington</span>
         </div>
       </div>
