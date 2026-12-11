@@ -362,10 +362,13 @@ const renderLayout = ({ pageId, title, description, canonicalPath, content }) =>
 const renderChronicleLinks = (links = []) => {
   if (!links.length) return "";
   return `<div class="chronicle-links">${links
-    .map(
-      (l) =>
-        `<a href="${esc(l.href)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}${ICON_ARROW_EXT}</a>`
-    )
+    .map((l) => {
+      const isExt = /^https?:/i.test(l.href);
+      const href = isExt ? l.href : urlPath(l.href);
+      const extAttr = isExt ? ' target="_blank" rel="noopener noreferrer"' : "";
+      const arrow = isExt ? ICON_ARROW_EXT : ICON_ARROW_RIGHT;
+      return `<a href="${esc(href)}"${extAttr}>${esc(l.label)}${arrow}</a>`;
+    })
     .join("")}</div>`;
 };
 
@@ -901,7 +904,17 @@ const buildGallery = () => {
         : "";
       const nPhotos = (c.photos || []).length;
       const countClass =
-        nPhotos === 1 ? " album-photos--count-1" : nPhotos === 2 ? " album-photos--count-2" : "";
+        c.layout === "grid-8"
+          ? " album-photos--grid-8"
+          : c.layout === "grid-5"
+          ? " album-photos--grid-5"
+          : c.layout === "grid-3-banner"
+          ? " album-photos--grid-3-banner"
+          : nPhotos === 1
+          ? " album-photos--count-1"
+          : nPhotos === 2
+          ? " album-photos--count-2"
+          : "";
       const photosHtml = nPhotos
         ? `<div class="album-photos${countClass}">${c.photos
             .map(
@@ -916,7 +929,9 @@ const buildGallery = () => {
               <figcaption>${esc(ph.caption || ph.alt)}</figcaption>
             </figure>`
             )
-            .join("")}</div>`
+            .join("")}</div>${
+            c.credit ? `<p class="chronicle-credit">${esc(c.credit)}</p>` : ""
+          }`
         : "";
       return `
       <section class="album-block" id="${esc(c.id)}">

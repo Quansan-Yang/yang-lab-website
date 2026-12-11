@@ -8,6 +8,10 @@
       {
         "label": "UW MSE Feature Story",
         "href": "https://mse.washington.edu/news/article/2026-12-10/biosensor-chips-womens-health"
+      },
+      {
+        "label": "All 8 Photos in Gallery",
+        "href": "/gallery/#uw-mse-delphi-2026"
       }
     ],
     "images": [
@@ -22,24 +26,6 @@
         "alt": "Gold-colored flexible biosensor chips inside a Petri dish",
         "caption": "Flexible biosensor chips developed for multi-day wearable sweat sensing.",
         "position": "50% 50%"
-      },
-      {
-        "src": "assets/images/news-uw-mse-delphi-2026-team2.jpg",
-        "alt": "Postdoc Dongmin Shi, undergraduate student Erika Lee, and Ph.D. student Sungeun Kim inspecting flexible biosensors",
-        "caption": "Dr. Dongmin Shi, Erika Lee, and Sungeun Kim inspecting flexible biosensors.",
-        "position": "50% 25%"
-      },
-      {
-        "src": "assets/images/news-uw-mse-delphi-2026-prototype.jpg",
-        "alt": "Master's student Daniel Liu preparing a wired biosensor electrode test setup",
-        "caption": "Daniel Liu preparing a wired biosensor electrode test setup.",
-        "position": "50% 45%"
-      },
-      {
-        "src": "assets/images/news-uw-mse-delphi-2026-microscope.jpg",
-        "alt": "Undergraduate student Charles Schuelke inspecting a wired biosensor chip under a stereomicroscope",
-        "caption": "Charles Schuelke inspecting a biosensor chip under a stereomicroscope.",
-        "position": "50% 35%"
       }
     ],
     "imageCredit": "Photos: Mark Stone / University of Washington."
@@ -55,6 +41,37 @@
         "href": "https://www.wrfseattle.org/grants/building-the-innovation-ecosystem/"
       }
     ]
+  },
+  {
+    "date": "Oct 2026",
+    "year": 2026,
+    "category": "Media & Service",
+    "text": "Prof. Yang delivered an invited oral presentation, 'Biosensors for Continuous Molecular Monitoring and Early Warning' (with Co-PI Dr. Stephen A. McCartney), and led the innovation workshop roundtable 'Bio-Integrated Sensing: Materials and Devices in and on the Body' at the Kren Engineering-Based Medicine Initiative (KEMi) Inaugural Symposium in Seattle.",
+    "links": [
+      {
+        "label": "KEMi Inaugural Symposium",
+        "href": "https://kemi.uw.edu/kemi-inaugural-symposium"
+      },
+      {
+        "label": "More Photos in Gallery",
+        "href": "/gallery/#kemi-symposium-2026"
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/images/kemi-symposium-2026-oral.jpg",
+        "alt": "Prof. Quansan Yang delivering an oral presentation at the KEMi Inaugural Symposium",
+        "caption": "Prof. Yang delivering an oral presentation at the KEMi Inaugural Symposium.",
+        "position": "50% 22%"
+      },
+      {
+        "src": "assets/images/kemi-symposium-2026-roundtable.jpg",
+        "alt": "Prof. Quansan Yang leading the Bio-Integrated Sensing innovation workshop roundtable at KEMi",
+        "caption": "Leading the Bio-Integrated Sensing innovation workshop roundtable.",
+        "position": "50% 30%"
+      }
+    ],
+    "imageCredit": "Photos: UW Kren Engineering-Based Medicine Initiative (KEMi)."
   },
   {
     "date": "Oct 2026",

@@ -1,6 +1,106 @@
 {
   "collections": [
     {
+      "id": "uw-mse-delphi-2026",
+      "date": "Fall 2026",
+      "title": "UW MSE Feature: Wearable Biosensors for Women's Health",
+      "description": "Behind-the-scenes lab photography by University Photographer Mark Stone for the UW Materials Science & Engineering feature story on The Yang Lab's ARPA-H Delphi reusable sweat biosensor project.",
+      "link": {
+        "label": "UW MSE Feature Story",
+        "href": "https://mse.washington.edu/news/article/2026-12-10/biosensor-chips-womens-health"
+      },
+      "layout": "grid-8",
+      "credit": "Photos: Mark Stone / University of Washington.",
+      "photos": [
+        {
+          "src": "assets/images/news-uw-mse-delphi-2026-team1.jpg",
+          "alt": "Prof. Quansan Yang with Ph.D. students Jiaxing Shen and Xunqi Zhang in the NanoES lab",
+          "caption": "Prof. Quansan Yang with Ph.D. students Jiaxing Shen and Xunqi Zhang in the lab",
+          "position": "50% 25%"
+        },
+        {
+          "src": "assets/images/news-uw-mse-delphi-2026-chips.jpg",
+          "alt": "Gold-colored flexible biosensor chips inside a Petri dish",
+          "caption": "Flexible biosensor chips developed for multi-day wearable sweat sensing",
+          "position": "50% 50%"
+        },
+        {
+          "src": "assets/images/news-uw-mse-delphi-2026-discussion.jpg",
+          "alt": "Prof. Quansan Yang, Dr. Yuxuan Guo, and Charles Schuelke discussing biosensor experiments in the NanoES lab",
+          "caption": "Prof. Quansan Yang, Dr. Yuxuan Guo, and Charles Schuelke in the NanoES lab",
+          "position": "50% 25%"
+        },
+        {
+          "src": "assets/images/news-uw-mse-delphi-2026-microscope-team.jpg",
+          "alt": "Dr. Yuxuan Guo, Daniel Liu, Erika Lee, and Sungeun Kim collaborating at the optical microscope station",
+          "caption": "Dr. Yuxuan Guo, Daniel Liu, Erika Lee, and Sungeun Kim at the microscope bench",
+          "position": "50% 22%"
+        },
+        {
+          "src": "assets/images/news-uw-mse-delphi-2026-daniel.jpg",
+          "alt": "Master's student Daniel Liu with Prof. Quansan Yang and Charles Schuelke in the NanoES lab",
+          "caption": "Daniel Liu, Prof. Quansan Yang, and Charles Schuelke reviewing biosensor testing",
+          "position": "50% 28%"
+        },
+        {
+          "src": "assets/images/news-uw-mse-delphi-2026-team2.jpg",
+          "alt": "Postdoc Dongmin Shi, undergraduate student Erika Lee, and Ph.D. student Sungeun Kim inspecting flexible biosensors",
+          "caption": "Dr. Dongmin Shi, Erika Lee, and Sungeun Kim inspecting flexible biosensors",
+          "position": "50% 25%"
+        },
+        {
+          "src": "assets/images/news-uw-mse-delphi-2026-laser.jpg",
+          "alt": "Ph.D. student Xunqi Zhang and Prof. Quansan Yang positioning a flexible biosensor array for optical inspection",
+          "caption": "Xunqi Zhang and Prof. Quansan Yang loading a patterned sensor array for inspection",
+          "position": "50% 25%"
+        },
+        {
+          "src": "assets/images/news-uw-mse-delphi-2026-microscope.jpg",
+          "alt": "Undergraduate student Charles Schuelke inspecting a wired biosensor chip under a stereomicroscope",
+          "caption": "Charles Schuelke inspecting a biosensor chip under a stereomicroscope",
+          "position": "50% 35%"
+        }
+      ]
+    },
+    {
+      "id": "kemi-symposium-2026",
+      "date": "Fall 2026",
+      "title": "KEMi Inaugural Symposium 2026",
+      "description": "Prof. Yang presented an invited oral talk on ultrasound-readable biosensors for early warning of preterm birth (with Co-PI Dr. Stephen A. McCartney) and led the Bio-Integrated Sensing innovation workshop roundtable in Seattle.",
+      "link": {
+        "label": "KEMi Inaugural Symposium",
+        "href": "https://kemi.uw.edu/kemi-inaugural-symposium"
+      },
+      "layout": "grid-3-banner",
+      "credit": "Photos: UW Kren Engineering-Based Medicine Initiative (KEMi).",
+      "photos": [
+        {
+          "src": "assets/images/kemi-symposium-2026-oral.jpg",
+          "alt": "Prof. Quansan Yang delivering an oral presentation at the KEMi Inaugural Symposium",
+          "caption": "Prof. Yang delivering an invited oral presentation at the KEMi Inaugural Symposium",
+          "position": "50% 22%"
+        },
+        {
+          "src": "assets/images/kemi-symposium-2026-roundtable.jpg",
+          "alt": "Prof. Quansan Yang leading the Bio-Integrated Sensing innovation workshop roundtable at KEMi",
+          "caption": "Bio-Integrated Sensing innovation workshop roundtable",
+          "position": "50% 30%"
+        },
+        {
+          "src": "assets/images/kemi-symposium-2026-discussion.jpg",
+          "alt": "Prof. Quansan Yang in discussion during the KEMi innovation workshop",
+          "caption": "Roundtable discussion with UW Medicine and Engineering colleagues",
+          "position": "50% 25%"
+        },
+        {
+          "src": "assets/images/kemi-symposium-2026-group.jpg",
+          "alt": "KEMi Inaugural Symposium speakers and project leads on stage in Seattle",
+          "caption": "KEMi Inaugural Symposium speakers and project leads with founders George and Martina Kren joining remotely",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    {
       "id": "group-2026",
       "date": "Spring 2026",
       "title": "Yang Lab at NanoES",
