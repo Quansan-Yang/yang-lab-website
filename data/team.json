@@ -238,9 +238,8 @@
           "role": "Undergraduate Student",
           "startYear": "2026",
           "status": "active",
-          "photo": null,
-          "initials": "CS",
-          "plateSubtitle": "B.S. · UW MSE",
+          "photo": "assets/images/team-charles-schuelke.jpg",
+          "photoPosition": "50% 18%",
           "education": [
             "B.S. Student, Materials Science & Engineering, University of Washington"
           ],
