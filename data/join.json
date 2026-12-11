@@ -49,6 +49,30 @@
   "applicationNote": "For inquiries not handled through formal UW graduate admissions, email Prof. Yang with your CV and a concise cover letter.",
   "teachingHighlight": {
     "title": "Mentoring & Teaching at UW",
-    "text": "Every member works closely with Prof. Yang through weekly 1-on-1 discussions and group meetings focused on first-principles reasoning, careful experimental characterization, and clear scientific writing. Prof. Yang teaches in UW Materials Science & Engineering and was voted Faculty of the Year by the MSE junior class in 2026."
+    "text": "Our lab culture is built on transparency, statistical rigor, and inclusion. Every member works closely with Prof. Yang and senior mentors through weekly 1-on-1s and open project meetings centered on reasoning from ground-truth knowledge, step-by-step experimental characterization, and clear scientific communication. Prof. Yang teaches in UW Materials Science & Engineering and was voted Faculty of the Year by the MSE junior class in 2026."
+  },
+  "recommendedReading": {
+    "kicker": "Recommended Reading",
+    "title": "Engineering {X}",
+    "text": "For prospective students, lab members, and anyone curious about how we think about science, we strongly recommend Engineering {X} - an essay series led by Prof. Edward S. Boyden and members, alumni, and friends of the MIT Synthetic Neurobiology group, where Prof. Yang completed his postdoctoral training. Every essay offers sharp, practical perspectives on scientific discovery, structured problem-solving, engineering serendipity, and turning failure into progress.",
+    "primaryLink": {
+      "label": "Read Engineering {X} on Substack",
+      "href": "https://engineeringx.substack.com/"
+    },
+    "featuredLabel": "Selected essays:",
+    "featuredLinks": [
+      {
+        "label": "The Tiling Tree Method",
+        "href": "https://engineeringx.substack.com/p/the-tiling-tree-method"
+      },
+      {
+        "label": "Engineering Serendipity",
+        "href": "https://engineeringx.substack.com/p/engineering-serendipity"
+      },
+      {
+        "label": "How to Turn Failure into Success",
+        "href": "https://engineeringx.substack.com/p/how-to-turn-failure-into-success"
+      }
+    ]
   }
 }

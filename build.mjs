@@ -1053,7 +1053,39 @@ const buildJoin = () => {
           <div class="join-essay-kicker">Culture &amp; Teaching</div>
           <h2 class="join-essay-title">${esc(join.teachingHighlight.title)}</h2>
           <p>${esc(join.teachingHighlight.text)}</p>
-        </section>
+        </section>${
+          join.recommendedReading
+            ? `
+        <section class="join-essay-section" id="recommended-reading">
+          <div class="join-essay-kicker">${esc(join.recommendedReading.kicker)}</div>
+          <h2 class="join-essay-title">${esc(join.recommendedReading.title)}</h2>
+          <p>${esc(join.recommendedReading.text)}</p>
+          ${
+            join.recommendedReading.primaryLink
+              ? `<div class="join-essay-links"><a class="editorial-link" href="${esc(
+                  join.recommendedReading.primaryLink.href
+                )}" target="_blank" rel="noopener noreferrer">${esc(
+                  join.recommendedReading.primaryLink.label
+                )}${ICON_ARROW_EXT}</a></div>`
+              : ""
+          }
+          ${
+            (join.recommendedReading.featuredLinks || []).length
+              ? `<div class="join-reading-list"><span class="join-reading-label">${esc(
+                  join.recommendedReading.featuredLabel || "Selected essays:"
+                )}</span>${join.recommendedReading.featuredLinks
+                  .map(
+                    (l) =>
+                      `<a href="${esc(l.href)}" target="_blank" rel="noopener noreferrer">${esc(
+                        l.label
+                      )}${ICON_ARROW_EXT}</a>`
+                  )
+                  .join("")}</div>`
+              : ""
+          }
+        </section>`
+            : ""
+        }
       </div>
     </div>
   </section>`;

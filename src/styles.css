@@ -1980,6 +1980,36 @@ select:focus-visible {
   gap: 12px 28px;
 }
 
+.join-reading-list {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 20px;
+  font-size: var(--fs-sm);
+  color: var(--ink-3);
+}
+
+.join-reading-label {
+  color: var(--ink-3);
+}
+
+.join-reading-list a {
+  display: inline-flex;
+  align-items: baseline;
+  color: var(--uw-purple);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(75, 46, 131, 0.28);
+  padding-bottom: 1px;
+  transition: color 0.18s var(--ease-editorial), border-color 0.18s var(--ease-editorial);
+}
+
+.join-reading-list a:hover,
+.join-reading-list a:focus-visible {
+  color: var(--uw-gold-ink);
+  border-bottom-color: var(--uw-gold-ink);
+}
+
 .not-found-action {
   margin-top: 24px;
 }
