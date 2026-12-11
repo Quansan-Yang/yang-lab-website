@@ -1,5 +1,50 @@
 [
   {
+    "date": "Dec 2026",
+    "year": 2026,
+    "category": "Media & Service",
+    "text": "UW Materials Science & Engineering published a feature story, 'Chipping in for women's health,' highlighting The Yang Lab's ARPA-H Delphi project to develop reusable, wearable sweat biosensors for tracking perimenopause hormone and inflammation changes in collaboration with Prof. David Baker (UW IPD) and Prof. Jiaobing Tu (NUS).",
+    "links": [
+      {
+        "label": "UW MSE Feature Story",
+        "href": "https://mse.washington.edu/news/article/2026-12-10/biosensor-chips-womens-health"
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/images/news-uw-mse-delphi-2026-team1.jpg",
+        "alt": "Prof. Quansan Yang with Ph.D. students Jiaxing Shen and Xunqi Zhang in the NanoES lab",
+        "caption": "Prof. Quansan Yang with Ph.D. students Jiaxing Shen and Xunqi Zhang in the lab.",
+        "position": "50% 25%"
+      },
+      {
+        "src": "assets/images/news-uw-mse-delphi-2026-chips.jpg",
+        "alt": "Gold-colored flexible biosensor chips inside a Petri dish",
+        "caption": "Flexible biosensor chips developed for multi-day wearable sweat sensing.",
+        "position": "50% 50%"
+      },
+      {
+        "src": "assets/images/news-uw-mse-delphi-2026-team2.jpg",
+        "alt": "Postdoc Dongmin Shi, undergraduate student Erika Lee, and Ph.D. student Sungeun Kim inspecting flexible biosensors",
+        "caption": "Dr. Dongmin Shi, Erika Lee, and Sungeun Kim inspecting flexible biosensors.",
+        "position": "50% 25%"
+      },
+      {
+        "src": "assets/images/news-uw-mse-delphi-2026-prototype.jpg",
+        "alt": "Master's student Daniel Liu preparing a wired biosensor electrode test setup",
+        "caption": "Daniel Liu preparing a wired biosensor electrode test setup.",
+        "position": "50% 45%"
+      },
+      {
+        "src": "assets/images/news-uw-mse-delphi-2026-microscope.jpg",
+        "alt": "Undergraduate student Charles Schuelke inspecting a wired biosensor chip under a stereomicroscope",
+        "caption": "Charles Schuelke inspecting a biosensor chip under a stereomicroscope.",
+        "position": "50% 35%"
+      }
+    ],
+    "imageCredit": "Photos: Mark Stone / University of Washington."
+  },
+  {
     "date": "Nov 2026",
     "year": 2026,
     "category": "Awards",

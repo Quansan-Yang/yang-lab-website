@@ -889,6 +889,45 @@ select:focus-visible {
   color: var(--ink-3);
 }
 
+.chronicle-gallery {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 18px 16px;
+}
+
+.chronicle-gallery-fig {
+  grid-column: span 2;
+}
+
+.chronicle-gallery--count-5 .chronicle-gallery-fig:nth-child(1),
+.chronicle-gallery--count-5 .chronicle-gallery-fig:nth-child(2) {
+  grid-column: span 3;
+}
+
+.chronicle-gallery--count-5 .chronicle-gallery-fig:nth-child(1) .chronicle-gallery-trigger,
+.chronicle-gallery--count-5 .chronicle-gallery-fig:nth-child(2) .chronicle-gallery-trigger {
+  aspect-ratio: 3 / 2;
+}
+
+.chronicle-gallery-trigger {
+  aspect-ratio: 16 / 10;
+}
+
+.chronicle-gallery-fig figcaption {
+  margin-top: 7px;
+  font-size: 0.85rem;
+  line-height: 1.42;
+}
+
+.chronicle-credit {
+  margin: 12px 0 2px;
+  font-family: var(--font-body);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.02em;
+  color: var(--ink-3);
+}
+
 .news-prior-head {
   margin: 52px 0 16px;
 }
@@ -2265,6 +2304,17 @@ dialog.lightbox::backdrop {
   .album-photos--count-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+  .chronicle-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .chronicle-gallery-fig,
+  .chronicle-gallery--count-5 .chronicle-gallery-fig:nth-child(1),
+  .chronicle-gallery--count-5 .chronicle-gallery-fig:nth-child(2) {
+    grid-column: span 1;
+  }
+  .chronicle-gallery--count-5 .chronicle-gallery-fig:nth-child(5) {
+    grid-column: span 2;
+  }
 }
 
 @media (max-width: 560px) {
@@ -2350,8 +2400,15 @@ dialog.lightbox::backdrop {
   }
   .album-photos,
   .album-photos--count-2,
-  .album-photos--count-1 {
+  .album-photos--count-1,
+  .chronicle-gallery {
     grid-template-columns: 1fr;
+  }
+  .chronicle-gallery-fig,
+  .chronicle-gallery--count-5 .chronicle-gallery-fig:nth-child(1),
+  .chronicle-gallery--count-5 .chronicle-gallery-fig:nth-child(2),
+  .chronicle-gallery--count-5 .chronicle-gallery-fig:nth-child(5) {
+    grid-column: span 1;
   }
   .chronicle-row,
   .alumni-item {

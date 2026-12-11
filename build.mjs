@@ -795,7 +795,29 @@ const buildNews = () => {
           <p class="chronicle-text"><span class="chronicle-cat">${esc(n.category)}</span>${esc(n.text)}</p>
           ${renderChronicleLinks(n.links)}
           ${
-            n.image
+            (n.images || []).length
+              ? `<div class="chronicle-gallery chronicle-gallery--count-${n.images.length}">${n.images
+                  .map(
+                    (ph) => `<figure class="album-fig chronicle-gallery-fig">
+                <button class="album-trigger chronicle-gallery-trigger" type="button" aria-label="Enlarge ${esc(
+                  ph.caption || ph.alt
+                )}">
+                  <img src="${urlPath(ph.src)}" alt="${esc(ph.alt)}"${dimAttrs(
+                      ph.src
+                    )} loading="lazy" decoding="async" style="object-position: ${esc(
+                      ph.position || "50% 35%"
+                    )};" />
+                  <span class="album-zoom-cue" aria-hidden="true">${ICON_EXPAND}</span>
+                </button>
+                <figcaption>${esc(ph.caption || ph.alt)}</figcaption>
+              </figure>`
+                  )
+                  .join("")}</div>${
+                  n.imageCredit
+                    ? `<p class="chronicle-credit">${esc(n.imageCredit)}</p>`
+                    : ""
+                }`
+              : n.image
               ? `<figure class="chronicle-figure"><img src="${urlPath(n.image)}" alt="${esc(
                   n.imageCaption || n.text
                 )}"${dimAttrs(n.image)} loading="lazy" decoding="async" />${
@@ -842,7 +864,22 @@ const buildNews = () => {
         <span>No news entries in this category.</span>
       </div>
     </div>
-  </section>`;
+  </section>
+
+  <dialog id="gallery-lightbox" class="lightbox" aria-label="Photograph viewer">
+    <div class="lightbox-wrap">
+      <img id="lightbox-img" alt="" />
+      <div class="lightbox-bar">
+        <span id="lightbox-caption"></span>
+        <div class="lightbox-controls">
+          <span id="lightbox-counter" class="lightbox-counter"></span>
+          <button id="lightbox-prev" class="lightbox-btn" type="button" aria-label="Previous photograph">Prev</button>
+          <button id="lightbox-next" class="lightbox-btn" type="button" aria-label="Next photograph">Next</button>
+          <button id="lightbox-close" class="lightbox-btn" type="button">Close</button>
+        </div>
+      </div>
+    </div>
+  </dialog>`;
 
   return renderLayout({
     pageId: "news",
