@@ -1555,15 +1555,6 @@ select:focus-visible {
   font-variant-numeric: lining-nums tabular-nums;
 }
 
-.pub-year-count {
-  display: block;
-  margin-top: 4px;
-  font-family: var(--font-body);
-  font-size: 0.76rem;
-  color: var(--ink-3);
-  font-variant-numeric: lining-nums tabular-nums;
-}
-
 .bib-list {
   list-style: none;
   margin: 0;
@@ -2332,13 +2323,7 @@ dialog.lightbox::backdrop {
   .pub-year-rail {
     position: static;
     padding-top: 0;
-    display: flex;
-    align-items: baseline;
-    gap: 12px;
     margin-bottom: 4px;
-  }
-  .pub-year-count {
-    margin-top: 0;
   }
   .bib-entry {
     margin-left: 0;

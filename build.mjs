@@ -694,9 +694,6 @@ const buildPublications = () => {
       <section class="pub-year-block" data-year-group="${yr}">
         <div class="pub-year-rail">
           <h2 class="pub-year-num">${yr}</h2>
-          <span class="pub-year-count" data-year-count="${yr}">${yrPubs.length} ${
-        yrPubs.length === 1 ? "entry" : "entries"
-      }</span>
         </div>
         <ol class="bib-list">${items}</ol>
       </section>`;

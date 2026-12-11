@@ -137,10 +137,6 @@
           (el) => el.style.display !== "none"
         ).length;
         blk.style.display = visInBlk > 0 ? "" : "none";
-        const yrCountEl = blk.querySelector("[data-year-count]");
-        if (yrCountEl) {
-          yrCountEl.textContent = `${visInBlk} ${visInBlk === 1 ? "entry" : "entries"}`;
-        }
       });
 
       if (pubCount) {
