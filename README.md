@@ -6,13 +6,13 @@ Editorial static website for **The Yang Lab** (Department of Materials Science a
 - `data/site.json` - Lab identity, address, email, navigation, social/academic links
 - `data/highlights.json` - 8 selected published research highlights on the Home page
 - `data/team.json` - PI, postdocs, Ph.D./visiting students, master's, undergraduates, and alumni
-- `data/publications.json` - Complete bibliography with topic tags, press/cover badges, and auto-generated BibTeX
-- `data/news.json` - Chronological news archive with category tags and photos
-- `data/gallery.json` - Lab photos, showcase albums, and outreach video
-- `data/join.json` - Open positions, UW MSE/MolES admissions links, and mentoring philosophy
-- `assets/images/` - Self-hosted original high-resolution photographs and figures
-- `src/styles.css` & `src/app.js` - Editorial academic design system + progressive-enhancement filtering, BibTeX modal, and lightbox
-- `build.mjs` - Zero-dependency Node static site generator with built-in quality gates (ASCII `-` check, legacy `mit.edu` guard, and automatic Wix URL redirects `/team-3`, `/media`, `/about-1`, `/contact-3`)
+- `data/publications.json` - Complete bibliography with verified Crossref/PubMed volume/issue/page locators, permanent slugs, topic tags, press/cover badges, and auto-generated BibTeX
+- `data/news.json` - Chronological news archive with stable anchors, category tags, RSS dates, and lightbox photos
+- `data/gallery.json` - Lab photos, showcase albums, and reciprocal news links
+- `data/join.json` - Open positions, UW MSE/MolES admissions guidance, mentoring philosophy, and recommended reading
+- `assets/images/` - Self-hosted original high-resolution photographs, figures, and progressive-enhancement `.webp` renditions
+- `src/styles.css` & `src/app.js` - v3.2 Quiet Prestige editorial design system + progressive-enhancement multi-token/DOI filtering, BibTeX/Plain-Citation modal, and keyboard/touch lightbox
+- `build.mjs` - Zero-dependency Node static site generator with built-in quality gates (ASCII `-` & soft-hyphen check, asset/locator/fragment integrity, legacy `mit.edu` guard, RSS/sitemap/JSON-LD, and automatic redirects `/research`, `/team-3`, `/media`, `/about-1`, `/contact-3`)
 
 ## Local Build & Preview
 ```bash

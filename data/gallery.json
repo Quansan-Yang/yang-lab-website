@@ -60,13 +60,17 @@
           "caption": "Charles Schuelke inspecting a biosensor chip under a stereomicroscope",
           "position": "50% 35%"
         }
-      ]
+      ],
+      "newsLink": {
+        "label": "Read News Entry",
+        "href": "/news/#uw-mse-feature-2026"
+      }
     },
     {
       "id": "kemi-symposium-2026",
       "date": "Fall 2026",
       "title": "KEMi Inaugural Symposium 2026",
-      "description": "Prof. Yang presented an invited oral talk on ultrasound-readable biosensors for early warning of preterm birth (with Co-PI Dr. Stephen A. McCartney) and led the Bio-Integrated Sensing innovation workshop roundtable in Seattle.",
+      "description": "Prof. Yang delivered an invited oral presentation, 'Biosensors for Continuous Molecular Monitoring and Early Warning' (with Co-PI Dr. Stephen A. McCartney), and led the Bio-Integrated Sensing innovation workshop roundtable in Seattle.",
       "link": {
         "label": "KEMi Inaugural Symposium",
         "href": "https://kemi.uw.edu/kemi-inaugural-symposium"
@@ -98,7 +102,11 @@
           "caption": "KEMi Inaugural Symposium speakers and project leads with founders George and Martina Kren joining remotely",
           "position": "50% 50%"
         }
-      ]
+      ],
+      "newsLink": {
+        "label": "Read News Entry",
+        "href": "/news/#kemi-symposium-2026"
+      }
     },
     {
       "id": "group-2026",
@@ -119,7 +127,7 @@
       "id": "uw-expo-2026",
       "date": "Spring 2026",
       "title": "UW ITHS / KEMi Expo 2026",
-      "description": "Xunqi presented research supported by the Kren Engineering-based Medicine Initiative (KEMi) at the UW Expo 2026.",
+      "description": "Xunqi presented research supported by the Kren Engineering-Based Medicine Initiative (KEMi) at the UW Expo 2026.",
       "link": {
         "label": "UW Expo 2026 details",
         "href": "https://www.iths.org/expo26/"

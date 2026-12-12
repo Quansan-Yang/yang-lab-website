@@ -28,7 +28,11 @@
         "position": "50% 50%"
       }
     ],
-    "imageCredit": "Photos: Mark Stone / University of Washington."
+    "imageCredit": "Photos: Mark Stone / University of Washington.",
+    "feedGuid": "https://www.quansanyang.com/news/#item-9b4b166aa64a",
+    "id": "uw-mse-feature-2026",
+    "headline": "UW MSE Feature: Chipping in for women's health",
+    "isoDate": "2026-12-10"
   },
   {
     "date": "Nov 2026",
@@ -40,7 +44,10 @@
         "label": "WRF Fellowship Overview",
         "href": "https://www.wrfseattle.org/grants/building-the-innovation-ecosystem/"
       }
-    ]
+    ],
+    "feedGuid": "https://www.quansanyang.com/news/#item-22f3ccc70cea",
+    "id": "wrf-howell-fellowship-2026",
+    "headline": "WRF - Ronald S. Howell Distinguished Faculty Fellow"
   },
   {
     "date": "Oct 2026",
@@ -71,14 +78,21 @@
         "position": "50% 30%"
       }
     ],
-    "imageCredit": "Photos: UW Kren Engineering-Based Medicine Initiative (KEMi)."
+    "imageCredit": "Photos: UW Kren Engineering-Based Medicine Initiative (KEMi).",
+    "feedGuid": "https://www.quansanyang.com/news/#item-29cdccd3d7ac",
+    "id": "kemi-symposium-2026",
+    "headline": "KEMi Inaugural Symposium Oral Presentation & Roundtable",
+    "isoDate": "2026-10-22"
   },
   {
     "date": "Oct 2026",
     "year": 2026,
     "category": "People",
     "text": "Welcome to Dr. Yuxuan Guo, who joins The Yang Lab as a postdoctoral researcher.",
-    "links": []
+    "links": [],
+    "feedGuid": "https://www.quansanyang.com/news/#item-fbe743771cca",
+    "id": "welcome-yuxuan-guo-2026",
+    "headline": "Welcome Dr. Yuxuan Guo"
   },
   {
     "date": "Oct 2026",
@@ -90,14 +104,20 @@
         "label": "ARPA-H Delphi Award",
         "href": "https://arpa-h.gov/explore-funding/awards/4749"
       }
-    ]
+    ],
+    "feedGuid": "https://www.quansanyang.com/news/#item-a6e00a776df6",
+    "id": "arpa-h-delphi-award-2026",
+    "headline": "ARPA-H Delphi Award"
   },
   {
     "date": "Sep 2026",
     "year": 2026,
     "category": "People",
     "text": "Welcome to Jiaxing Shen (Ph.D. student, MSE) and Sungeun Kim (visiting Ph.D. student, Korea University), who joined the lab this autumn.",
-    "links": []
+    "links": [],
+    "feedGuid": "https://www.quansanyang.com/news/#item-a52d71dbf306",
+    "id": "welcome-jiaxing-sungeun-2026",
+    "headline": "Welcome Jiaxing Shen & Sungeun Kim"
   },
   {
     "date": "Jul 2026",
@@ -113,7 +133,10 @@
         "label": "AFRL",
         "href": "https://www.afrl.af.mil/"
       }
-    ]
+    ],
+    "feedGuid": "https://www.quansanyang.com/news/#item-3e3a584ce5b2",
+    "id": "semi-flextech-award-2026",
+    "headline": "SEMI FlexTech / AFRL Award"
   },
   {
     "date": "May 2026",
@@ -127,7 +150,31 @@
         "label": "UW MSE Awards",
         "href": "https://mse.washington.edu/news/mseawards"
       }
-    ]
+    ],
+    "feedGuid": "https://www.quansanyang.com/news/#item-e1f973723509",
+    "id": "uw-mse-faculty-of-the-year-2026",
+    "isoDate": "2026-05-22",
+    "headline": "UW MSE Junior Class Faculty of the Year"
+  },
+  {
+    "date": "May 2026",
+    "year": 2026,
+    "category": "Media & Service",
+    "text": "In March and May 2026, Prof. Yang and collaborators published two papers on three-dimensional nanoprecise optical metastructures and spatially modulated nanophotonics in Nature Photonics and Light: Science & Applications.",
+    "links": [
+      {
+        "label": "Nature Photonics",
+        "href": "https://www.nature.com/articles/s41566-026-01896-1"
+      },
+      {
+        "label": "Light: Science & Applications",
+        "href": "https://www.nature.com/articles/s41377-025-02166-5"
+      }
+    ],
+    "feedGuid": "https://www.quansanyang.com/news/#item-86d8c690c094",
+    "id": "nature-photonics-lsa-2026",
+    "headline": "Two 3D Nanophotonics Papers in Nature Photonics & Light: Science & Applications",
+    "isoDate": "2026-05-12"
   },
   {
     "date": "Apr 2026",
@@ -139,51 +186,51 @@
         "label": "MolES Student Spotlight",
         "href": "https://www.moles.washington.edu/moles-student-spotlight/"
       }
-    ]
+    ],
+    "feedGuid": "https://www.quansanyang.com/news/#item-244997c6e12f",
+    "id": "daniel-mendoza-moles-spotlight-2026",
+    "isoDate": "2026-04-27",
+    "headline": "Daniel Mendoza Featured in MolES Student Spotlight"
   },
   {
     "date": "Apr 2026",
     "year": 2026,
     "category": "Awards",
     "text": "Daniel Mendoza received the MolE Service Award, recognizing one or two Ph.D. students annually for outstanding community service and public outreach. Congratulations, Daniel!",
-    "links": []
+    "links": [],
+    "feedGuid": "https://www.quansanyang.com/news/#item-907613140d7e",
+    "id": "daniel-mendoza-service-award-2026",
+    "headline": "Daniel Mendoza Receives MolE Service Award"
   },
   {
     "date": "Apr 2026",
     "year": 2026,
     "category": "People",
     "text": "Welcome to Dr. Dongmin Shi (Moore Foundation Postdoctoral Fellow) and Daniel Mendoza (MolES Ph.D. student) joining the lab.",
-    "links": []
+    "links": [],
+    "feedGuid": "https://www.quansanyang.com/news/#item-04d662a2f07e",
+    "id": "welcome-dongmin-daniel-2026",
+    "headline": "Welcome Dr. Dongmin Shi & Daniel Mendoza"
   },
   {
     "date": "Mar 2026",
     "year": 2026,
     "category": "Media & Service",
     "text": "Prof. Yang was invited to serve as a judge for MIT Technology Review's Innovators Under 35 (Global List) in 2026.",
-    "links": []
-  },
-  {
-    "date": "Feb 2026",
-    "year": 2026,
-    "category": "Media & Service",
-    "text": "Collaborative papers on 3D nanoprecise optical metastructures via isotropic vacancy shrinkage and spatially modulated 3D nanophotonics were published in Nature Photonics and Light: Science & Applications.",
-    "links": [
-      {
-        "label": "Nature Photonics",
-        "href": "https://www.nature.com/articles/s41566-026-01896-1"
-      },
-      {
-        "label": "Light: Science & Applications",
-        "href": "https://www.nature.com/articles/s41377-025-02166-5"
-      }
-    ]
+    "links": [],
+    "feedGuid": "https://www.quansanyang.com/news/#item-29f045840396",
+    "id": "mit-tr35-judge-2026",
+    "headline": "MIT Technology Review TR35 Judge (2026)"
   },
   {
     "date": "Nov 2025",
     "year": 2025,
     "category": "Awards",
     "text": "Dr. Dongmin Shi was awarded a two-year Gordon and Betty Moore Foundation Postdoctoral Fellowship. Congratulations, Dongmin, and thank you to the Moore Foundation and the UW College of Engineering.",
-    "links": []
+    "links": [],
+    "feedGuid": "https://www.quansanyang.com/news/#item-284f51432a9f",
+    "id": "dongmin-moore-fellowship-2025",
+    "headline": "Dr. Dongmin Shi Awarded Moore Foundation Fellowship"
   },
   {
     "date": "Aug 2025",
@@ -195,19 +242,25 @@
         "label": "Nano-Micro Letters",
         "href": "https://link.springer.com/journal/40820"
       }
-    ]
+    ],
+    "feedGuid": "https://www.quansanyang.com/news/#item-347b698facd3",
+    "id": "nano-micro-letters-board-2025",
+    "headline": "Nano-Micro Letters Youth Editorial Board"
   },
   {
     "date": "Jun 2025",
     "year": 2025,
     "category": "Grants",
-    "text": "The Yang Lab received a Kren Engineering-based Medicine Initiative (KEMi) Project Award with Dr. Stephen McCartney.",
+    "text": "The Yang Lab received a Kren Engineering-Based Medicine Initiative (KEMi) Project Award with Dr. Stephen McCartney.",
     "links": [
       {
         "label": "KEMi Projects",
         "href": "https://kemi.uw.edu/projects"
       }
-    ]
+    ],
+    "feedGuid": "https://www.quansanyang.com/news/#item-d0cfef489617",
+    "id": "kemi-project-award-2025",
+    "headline": "KEMi Project Award"
   },
   {
     "date": "Jun 2025",
@@ -219,7 +272,10 @@
         "label": "MolES Pilot Awards",
         "href": "https://www.moles.washington.edu/2025-moles-pilot-awards-fund-three-groundbreaking-research-initiatives/"
       }
-    ]
+    ],
+    "feedGuid": "https://www.quansanyang.com/news/#item-84281117632c",
+    "id": "moles-pilot-award-2025",
+    "headline": "MolES Pilot Award"
   },
   {
     "date": "Apr 2025",
@@ -231,14 +287,20 @@
         "label": "NNI Seed Grants",
         "href": "https://www.nano.uw.edu/uw-nanoes-announces-four-awardees-of-northwest-nanotechnology-infrastructure-seed-grants/"
       }
-    ]
+    ],
+    "feedGuid": "https://www.quansanyang.com/news/#item-d87a16f36aa6",
+    "id": "nni-seed-grant-2025",
+    "headline": "Northwest Nanotechnology Infrastructure Seed Grant"
   },
   {
     "date": "Mar 2025",
     "year": 2025,
     "category": "Media & Service",
     "text": "Prof. Yang served as a judge for MIT Technology Review's Innovators Under 35 (Global List) in 2025.",
-    "links": []
+    "links": [],
+    "feedGuid": "https://www.quansanyang.com/news/#item-b26fbe1b0d6b",
+    "id": "mit-tr35-judge-2025",
+    "headline": "MIT Technology Review TR35 Judge (2025)"
   },
   {
     "date": "Mar 2025",
@@ -250,7 +312,10 @@
         "label": "Fierce Electronics 40 Under 40",
         "href": "https://www.fierceelectronics.com/sensors/fierce-electronics-40-under-40-full-monty"
       }
-    ]
+    ],
+    "feedGuid": "https://www.quansanyang.com/news/#item-50ea9bd9f461",
+    "id": "fierce-electronics-40-under-40-2025",
+    "headline": "Fierce Electronics 40 Under 40"
   },
   {
     "date": "2023",
@@ -265,9 +330,12 @@
       },
       {
         "label": "Forbes 30 Under 30",
-        "href": "https://www.forbes.com/profile/quansan-yang/?sh=320c8e2ca82e"
+        "href": "https://www.forbes.com/profile/quansan-yang/"
       }
-    ]
+    ],
+    "feedGuid": "https://www.quansanyang.com/news/#item-0cd4ebb0b4f1",
+    "id": "mit-tr35-forbes-2023",
+    "headline": "MIT TR35 Global List & Forbes 30 Under 30"
   },
   {
     "date": "2022",
@@ -294,7 +362,10 @@
         "label": "TechXplore",
         "href": "https://techxplore.com/news/2022-08-transient-microelectromechanical-self-dissolve.html"
       }
-    ]
+    ],
+    "feedGuid": "https://www.quansanyang.com/news/#item-591550a0e260",
+    "id": "nature-electronics-cover-2022",
+    "headline": "Nature Electronics August Cover & Editorial"
   },
   {
     "date": "2022",
@@ -315,7 +386,10 @@
         "label": "Science News",
         "href": "https://www.sciencenews.org/article/nerve-cooler-pain-relief-electronic-implant"
       }
-    ]
+    ],
+    "feedGuid": "https://www.quansanyang.com/news/#item-ff85339fc8ba",
+    "id": "science-nerve-cooler-2022",
+    "headline": "Science Nerve Cooler & Perspective"
   },
   {
     "date": "2021",
@@ -328,6 +402,9 @@
         "label": "Nature Materials News & Views",
         "href": "https://www.nature.com/articles/s41563-021-01103-2"
       }
-    ]
+    ],
+    "feedGuid": "https://www.quansanyang.com/news/#item-43b1647c6ee9",
+    "id": "nature-materials-adhesives-2021",
+    "headline": "Nature Materials Bioresorbable Adhesives"
   }
 ]

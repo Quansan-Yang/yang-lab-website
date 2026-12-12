@@ -8,7 +8,9 @@
     "year": 2026,
     "image": "assets/images/hl-01-nature-photonics-2026.png",
     "url": "https://www.nature.com/articles/s41566-026-01896-1",
-    "pubNumber": 37
+    "pubNumber": 37,
+    "pubSlug": "visible-light-metastructures",
+    "webp": "assets/images/hl-01-nature-photonics-2026-900.webp"
   },
   {
     "id": "nature-electronics-2022",
@@ -19,7 +21,9 @@
     "year": 2022,
     "image": "assets/images/hl-02-nature-electronics-2022.png",
     "url": "https://www.nature.com/articles/s41928-022-00791-1",
-    "pubNumber": 26
+    "pubNumber": 26,
+    "pubSlug": "bioresorbable-mems",
+    "webp": "assets/images/hl-02-nature-electronics-2022-900.webp"
   },
   {
     "id": "science-2022",
@@ -30,7 +34,9 @@
     "year": 2022,
     "image": "assets/images/hl-03-science-2022.png",
     "url": "https://www.science.org/doi/full/10.1126/science.abl8532",
-    "pubNumber": 25
+    "pubNumber": 25,
+    "pubSlug": "nerve-cooling",
+    "webp": "assets/images/hl-03-science-2022-900.webp"
   },
   {
     "id": "nature-materials-2021",
@@ -41,7 +47,9 @@
     "year": 2021,
     "image": "assets/images/hl-04-nature-materials-2021.png",
     "url": "https://www.nature.com/articles/s41563-021-01051-x",
-    "pubNumber": 18
+    "pubNumber": 18,
+    "pubSlug": "hydrogel-adhesives",
+    "webp": "assets/images/hl-04-nature-materials-2021-900.webp"
   },
   {
     "id": "nature-comms-2022",
@@ -52,7 +60,9 @@
     "year": 2022,
     "image": "assets/images/hl-05-nature-comms-2022.png",
     "url": "https://www.nature.com/articles/s41467-022-34173-0",
-    "pubNumber": 27
+    "pubNumber": 27,
+    "pubSlug": "laser-bioresorbable-electronics",
+    "webp": "assets/images/hl-05-nature-comms-2022-900.webp"
   },
   {
     "id": "nature-comms-2020",
@@ -63,7 +73,9 @@
     "year": 2020,
     "image": "assets/images/hl-06-nature-comms-2020.png",
     "url": "https://www.nature.com/articles/s41467-020-19660-6",
-    "pubNumber": 13
+    "pubNumber": 13,
+    "pubSlug": "dynamic-covalent-nerve-stimulators",
+    "webp": "assets/images/hl-06-nature-comms-2020-900.webp"
   },
   {
     "id": "afm-2020",
@@ -74,7 +86,9 @@
     "year": 2020,
     "image": "assets/images/hl-07-afm-2020.png",
     "url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.201910718",
-    "pubNumber": 8
+    "pubNumber": 8,
+    "pubSlug": "intracranial-multisensors",
+    "webp": "assets/images/hl-07-afm-2020-900.webp"
   },
   {
     "id": "amr-2021",
@@ -85,6 +99,8 @@
     "year": 2021,
     "image": "assets/images/hl-08-amr-2021.png",
     "url": "https://pubs.acs.org/doi/abs/10.1021/accountsmr.1c00142",
-    "pubNumber": 17
+    "pubNumber": 17,
+    "pubSlug": "functional-hydrogel-review",
+    "webp": "assets/images/hl-08-amr-2021-900.webp"
   }
 ]

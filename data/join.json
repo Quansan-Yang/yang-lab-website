@@ -4,18 +4,18 @@
   "tracks": [
     {
       "id": "phd",
-      "title": "Ph.D. Students (Fall 2027)",
+      "title": "Ph.D. Students (Autumn 2027)",
       "status": "Recruiting 1-2 students",
-      "summary": "We plan to recruit one to two Ph.D. students for Fall 2027. Prospective students should apply directly through the UW Materials Science & Engineering (MSE) or Molecular Engineering & Sciences (MolES) Ph.D. programs and mention The Yang Lab in their statement of purpose.",
-      "details": "You are also welcome to email Prof. Yang with your CV prior to applying. Interviews are typically arranged after program application deadlines once submitted files have been reviewed.",
+      "summary": "We plan to recruit one to two Ph.D. students for Autumn 2027. Apply through UW Materials Science & Engineering (MSE; listed deadline January 5, 2027, 11:59 p.m. Pacific) or UW Molecular Engineering (MolE; listed Autumn 2027 deadline was December 5, 2026 - consult official MolE admissions for current guidance).",
+      "details": "In your MSE application, identify 1-3 faculty members whose work aligns with your interests and mention The Yang Lab in your statement of purpose. You are welcome to email Prof. Yang with your CV beforehand, though prior contact is not required by the MSE program. Interviews are typically arranged after program application deadlines once submitted files have been reviewed.",
       "links": [
         {
           "label": "UW MSE Ph.D. Admissions",
           "href": "https://mse.washington.edu/admission/phd"
         },
         {
-          "label": "UW MolES Ph.D. Admissions",
-          "href": "https://www.moles.washington.edu/landing/phd/"
+          "label": "UW MolE Ph.D. Admissions",
+          "href": "https://www.moles.washington.edu/phd-program/admissions/"
         }
       ]
     },
@@ -46,7 +46,7 @@
       ]
     }
   ],
-  "applicationNote": "For inquiries not handled through formal UW graduate admissions, email Prof. Yang with your CV and a concise cover letter.",
+  "applicationNote": "For direct inquiries outside formal UW graduate admissions, follow the instructions listed under your role.",
   "teachingHighlight": {
     "title": "Mentoring & Teaching at UW",
     "text": "Our lab culture is built on transparency, statistical rigor, and inclusion. Every member works closely with Prof. Yang and senior mentors through weekly 1-on-1s and open project meetings centered on reasoning from ground-truth knowledge, step-by-step experimental characterization, and clear scientific communication. Prof. Yang teaches in UW Materials Science & Engineering and was voted Faculty of the Year by the MSE junior class in 2026."

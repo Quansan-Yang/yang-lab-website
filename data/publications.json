@@ -10,11 +10,15 @@
     "firstOrCoFirst": true,
     "topic": "Photonics & Nanofabrication",
     "press": [],
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "volume": "20",
+    "issue": "6",
+    "pages": "653-663",
+    "slug": "visible-light-metastructures"
   },
   {
     "number": 36,
-    "authors": "Y. Salamin, G. Yang, B. Mills, A. G. Fonseca, C. Roques-Carmes, Q. Yang, J. Beroz, S. E. Kooi, M. d. M. Comella, K. Mak, S. Vaidya, D. Oran, C. Swain, Y. Sun, S. Maayani, J. Sloan, A. A. E. Elawad, J. J. Lopez, E. S. Boyden, M. Soljačić",
+    "authors": "Y. Salamin, G. Yang, B. Mills, A. Grossi Fonseca, C. Roques-Carmes, Q. Yang, J. Beroz, S. E. Kooi, M. de Miguel Comella, K. Mak, S. Vaidya, D. Oran, C. Swain, Y. Sun, S. Maayani, J. Sloan, A. Amin Elfadil Elawad, J. J. Lopez, E. S. Boyden, M. Soljačić",
     "title": "Three-dimensional nanophotonics with spatially modulated optical properties",
     "venue": "Light: Science & Applications",
     "year": 2026,
@@ -22,10 +26,58 @@
     "doi": "10.1038/s41377-025-02166-5",
     "firstOrCoFirst": false,
     "topic": "Photonics & Nanofabrication",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "volume": "15",
+    "issue": "1",
+    "articleNumber": "145",
+    "slug": "spatially-modulated-3d-nanophotonics",
+    "bibtexAuthors": [
+      "Salamin, Y.",
+      "Yang, G.",
+      "Mills, B.",
+      "Grossi Fonseca, A.",
+      "Roques-Carmes, C.",
+      "Yang, Q.",
+      "Beroz, J.",
+      "Kooi, S. E.",
+      "de Miguel Comella, M.",
+      "Mak, K.",
+      "Vaidya, S.",
+      "Oran, D.",
+      "Swain, C.",
+      "Sun, Y.",
+      "Maayani, S.",
+      "Sloan, J.",
+      "Amin Elfadil Elawad, A.",
+      "Lopez, J. J.",
+      "Boyden, E. S.",
+      "Soljačić, M."
+    ]
   },
   {
     "number": 35,
+    "authors": "H. Kariyawasam, R. Hettiarachchi, Q. Yang, A. Matlock, T. Nambara, H. Kusaka, Y. Kunai, P. T. C. So, E. S. Boyden, D. N. Wadduwage",
+    "title": "QuATON: quantization aware training of optical neurons",
+    "venue": "Optics Express",
+    "year": 2026,
+    "url": "https://doi.org/10.1364/OE.546074",
+    "doi": "10.1364/OE.546074",
+    "firstOrCoFirst": false,
+    "topic": "Photonics & Nanofabrication",
+    "publicationType": "journal",
+    "volume": "34",
+    "issue": "1",
+    "pages": "1-14",
+    "press": [
+      {
+        "label": "Preprint (2024)",
+        "href": "https://www.researchsquare.com/article/rs-4076842/v1"
+      }
+    ],
+    "slug": "quaton-optical-neurons"
+  },
+  {
+    "number": 34,
     "authors": "Z. Hu, H. Guo, D. An, M. Wu, A. Kaura, H. Oh, Y. Wang, M. Zhao, S. Li, Q. Yang, X. Ji, S. Li, B. Wang, D. Yoo, P. Tran, N. Ghoreishi-Haack, Y. Kozorovitskiy, Y. Huang, R. Li, J. A. Rogers",
     "title": "Bioresorbable multilayer organic-inorganic films for bioelectronic systems",
     "venue": "Advanced Materials",
@@ -34,10 +86,14 @@
     "doi": "10.1002/adma.202309421",
     "firstOrCoFirst": false,
     "topic": "Bioresorbable Systems",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "bioresorbable-multilayer-films",
+    "volume": "36",
+    "issue": "19",
+    "articleNumber": "e2309421"
   },
   {
-    "number": 34,
+    "number": 33,
     "authors": "Z. Hu, J. Zhao, H. Guo, R. Li, M. Wu, J. Shen, Y. Wang, Z. Qiao, Y. Xu, G. Haugstad, D. An, Z. Xie, I. Kandela, K. R. Nandoliya, Y. Chen, Y. Yu, Q. Yuan, J. Hou, Y. Deng, A. H. AlDubayan, Q. Yang, L. Zeng, D. Lu, J. Koo, W. Bai, E. Song, S. Yao, C. Wolverton, Y. Huang, J. A. Rogers",
     "title": "Ultrathin, transferred layers of silicon oxynitrides as tunable biofluid barriers for bioresorbable electronic systems",
     "venue": "Advanced Materials",
@@ -46,19 +102,11 @@
     "doi": "10.1002/adma.202307782",
     "firstOrCoFirst": false,
     "topic": "Bioresorbable Systems",
-    "publicationType": "journal"
-  },
-  {
-    "number": 33,
-    "authors": "H. Kariyawasam, R. Hettiarachchi, Q. Yang, A. Matlock, T. Nambara, H. Kusaka, Y. Kunai, P. T. So, E. S. Boyden, D. Wadduwage",
-    "title": "QuATON: Quantization aware training of optical neurons",
-    "venue": "Research Square",
-    "year": 2024,
-    "url": "https://www.researchsquare.com/article/rs-4076842/v1",
-    "doi": "10.21203/rs.3.rs-4076842/v1",
-    "firstOrCoFirst": false,
-    "topic": "Photonics & Nanofabrication",
-    "publicationType": "preprint"
+    "publicationType": "journal",
+    "slug": "silicon-oxynitride-barriers",
+    "volume": "36",
+    "issue": "15",
+    "articleNumber": "e2307782"
   },
   {
     "number": 32,
@@ -70,7 +118,11 @@
     "doi": "10.1038/s41467-023-42775-5",
     "firstOrCoFirst": false,
     "topic": "Bioresorbable Systems",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "resorbable-barrier-polymers",
+    "volume": "14",
+    "issue": "1",
+    "articleNumber": "7299"
   },
   {
     "number": 31,
@@ -82,7 +134,11 @@
     "doi": "10.1002/advs.202303429",
     "firstOrCoFirst": false,
     "topic": "Bioresorbable Systems",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "bioresorbable-cardiac-patch",
+    "volume": "10",
+    "issue": "27",
+    "articleNumber": "e2303429"
   },
   {
     "number": 30,
@@ -94,7 +150,10 @@
     "doi": "10.1117/12.2651937",
     "firstOrCoFirst": false,
     "topic": "Photonics & Nanofabrication",
-    "publicationType": "conference"
+    "publicationType": "presentation",
+    "slug": "visible-wavelength-d2nns",
+    "volume": "PC12389",
+    "paperId": "PC123890C"
   },
   {
     "number": 29,
@@ -106,7 +165,11 @@
     "doi": "10.1055/s-0042-1755261",
     "firstOrCoFirst": false,
     "topic": "Bioelectronics",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "microvascular-flow-sensing-jrm",
+    "volume": "39",
+    "issue": "3",
+    "pages": "231-237"
   },
   {
     "number": 28,
@@ -118,7 +181,11 @@
     "doi": "10.1038/s41596-022-00770-y",
     "firstOrCoFirst": false,
     "topic": "Bioelectronics",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "cardiac-pacemaker-implantation-protocol",
+    "volume": "18",
+    "issue": "2",
+    "pages": "374-395"
   },
   {
     "number": 27,
@@ -130,7 +197,11 @@
     "doi": "10.1038/s41467-022-34173-0",
     "firstOrCoFirst": true,
     "topic": "Bioresorbable Systems",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "laser-bioresorbable-electronics",
+    "volume": "13",
+    "issue": "1",
+    "articleNumber": "6518"
   },
   {
     "number": 26,
@@ -160,7 +231,11 @@
         "href": "https://techxplore.com/news/2022-08-transient-microelectromechanical-self-dissolve.html"
       }
     ],
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "bioresorbable-mems",
+    "volume": "5",
+    "issue": "8",
+    "pages": "526-538"
   },
   {
     "number": 25,
@@ -186,7 +261,11 @@
         "href": "https://www.sciencenews.org/article/nerve-cooler-pain-relief-electronic-implant"
       }
     ],
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "nerve-cooling",
+    "volume": "377",
+    "issue": "6601",
+    "pages": "109-115"
   },
   {
     "number": 24,
@@ -198,19 +277,26 @@
     "doi": "10.1016/j.bios.2022.114145",
     "firstOrCoFirst": false,
     "topic": "Bioelectronics",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "wireless-microvascular-thermal-sensors",
+    "volume": "206",
+    "articleNumber": "114145"
   },
   {
     "number": 23,
     "authors": "W. R. Moritz, D. Lu, Q. Yang, L. Jacobson, H. M. Arafa, D. Ostojich, W. Bai, H. Guo, C. Wu, S. Li, S. Li, Y. Huang, Y. Xu, Y. Yan, A. M. Westman, M. R. MacEwan, J. A. Rogers, M. A. Pet",
     "title": "Intramuscular microvascular flow sensing for flap monitoring in a porcine model of arterial and venous occlusion",
-    "venue": "Plastic and Reconstructive Surgery-Global Open",
+    "venue": "Plastic and Reconstructive Surgery - Global Open",
     "year": 2022,
     "url": "https://journals.lww.com/prsgo/fulltext/2022/06001/49__Intramuscular_Microvascular_Flow_Sensing_for.50.aspx",
-    "doi": "",
+    "doi": "10.1097/01.gox.0000842524.77095.fd",
     "firstOrCoFirst": false,
     "topic": "Bioelectronics",
-    "publicationType": "conference"
+    "publicationType": "abstract",
+    "volume": "10",
+    "issue": "6S",
+    "pages": "33",
+    "slug": "microvascular-flow-sensing-prsgo"
   },
   {
     "number": 22,
@@ -222,7 +308,11 @@
     "doi": "10.1038/s41467-022-30594-z",
     "firstOrCoFirst": false,
     "topic": "Photonics & Nanofabrication",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "wireless-optical-oxygen-probe",
+    "volume": "13",
+    "issue": "1",
+    "articleNumber": "3009"
   },
   {
     "number": 21,
@@ -230,23 +320,29 @@
     "title": "Submillimeter-scale multimaterial terrestrial robots",
     "venue": "Science Robotics",
     "year": 2022,
-    "url": "https://www.science.org/doi/abs/10.1126/scirobotics.Abn0602",
+    "url": "https://www.science.org/doi/abs/10.1126/scirobotics.abn0602",
     "doi": "10.1126/scirobotics.abn0602",
     "firstOrCoFirst": false,
     "topic": "Bioelectronics",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "submillimeter-terrestrial-robots",
+    "volume": "7",
+    "issue": "66",
+    "articleNumber": "eabn0602"
   },
   {
     "number": 20,
     "authors": "Y. Salamin, B. Mills, G. Yang, Q. Yang, C. Swain, D. Oran, J. Sloan, C. Roques-Carmes, J. Beroz, S. E. Kooi, E. S. Boyden, M. Soljačić",
     "title": "Three-dimensional optical crystals nanoprinted in a hydrogel",
-    "venue": "IEEE Conference on Lasers and Electro-Optics",
+    "venue": "Conference on Lasers and Electro-Optics (CLEO)",
     "year": 2022,
-    "url": "https://ieeexplore.ieee.org/abstract/document/9890505",
+    "url": "https://doi.org/10.1364/cleo_qels.2022.ff2d.1",
     "doi": "10.1364/cleo_qels.2022.ff2d.1",
     "firstOrCoFirst": false,
     "topic": "Photonics & Nanofabrication",
-    "publicationType": "conference"
+    "publicationType": "conference",
+    "slug": "hydrogel-optical-crystals-cleo",
+    "paperId": "FF2D.1"
   },
   {
     "number": 19,
@@ -258,7 +354,11 @@
     "doi": "10.1055/s-0041-1732361",
     "firstOrCoFirst": false,
     "topic": "Bioelectronics",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "intramuscular-nirs-flap-monitoring",
+    "volume": "38",
+    "issue": "4",
+    "pages": "321-327"
   },
   {
     "number": 18,
@@ -276,7 +376,11 @@
         "href": "https://www.nature.com/articles/s41563-021-01103-2"
       }
     ],
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "hydrogel-adhesives",
+    "volume": "20",
+    "issue": "11",
+    "pages": "1559-1570"
   },
   {
     "number": 17,
@@ -288,7 +392,11 @@
     "doi": "10.1021/accountsmr.1c00142",
     "firstOrCoFirst": true,
     "topic": "Soft Matter & Hydrogels",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "functional-hydrogel-review",
+    "volume": "2",
+    "issue": "11",
+    "pages": "1010-1023"
   },
   {
     "number": 16,
@@ -300,7 +408,11 @@
     "doi": "10.1126/sciadv.abj3686",
     "firstOrCoFirst": false,
     "topic": "Bioelectronics",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "3d-buckled-microfluidics",
+    "volume": "7",
+    "issue": "43",
+    "articleNumber": "eabj3686"
   },
   {
     "number": 15,
@@ -312,7 +424,11 @@
     "doi": "10.1038/s41467-021-25324-w",
     "firstOrCoFirst": false,
     "topic": "Bioelectronics",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "wireless-pressure-temperature-sensors",
+    "volume": "12",
+    "issue": "1",
+    "articleNumber": "5008"
   },
   {
     "number": 14,
@@ -320,11 +436,15 @@
     "title": "Patterning in colloidal droplets by forced airflow",
     "venue": "Journal of Applied Physics",
     "year": 2021,
-    "url": "https://pubs.aip.org/aip/jap/article-abstract/129/2/024701/158301/Patterning-in-colloidal-droplets-by-forced-airflow?redirectedFrom=fulltext",
+    "url": "https://pubs.aip.org/aip/jap/article-abstract/129/2/024701/158301/Patterning-in-colloidal-droplets-by-forced-airflow",
     "doi": "10.1063/5.0026182",
     "firstOrCoFirst": true,
     "topic": "Soft Matter & Hydrogels",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "colloidal-droplets-airflow",
+    "volume": "129",
+    "issue": "2",
+    "articleNumber": "024701"
   },
   {
     "number": 13,
@@ -336,7 +456,11 @@
     "doi": "10.1038/s41467-020-19660-6",
     "firstOrCoFirst": true,
     "topic": "Bioresorbable Systems",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "dynamic-covalent-nerve-stimulators",
+    "volume": "11",
+    "issue": "1",
+    "articleNumber": "5990"
   },
   {
     "number": 12,
@@ -348,7 +472,11 @@
     "doi": "10.1038/s41551-020-00604-w",
     "firstOrCoFirst": false,
     "topic": "Bioelectronics",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "catheter-multilayer-cardiac-arrays",
+    "volume": "4",
+    "issue": "10",
+    "pages": "997-1009"
   },
   {
     "number": 11,
@@ -360,7 +488,11 @@
     "doi": "10.1002/adfm.202003754",
     "firstOrCoFirst": false,
     "topic": "Bioresorbable Systems",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "bioresorbable-wireless-pressure-sensors",
+    "volume": "30",
+    "issue": "40",
+    "articleNumber": "2003754"
   },
   {
     "number": 10,
@@ -372,7 +504,11 @@
     "doi": "10.1002/adhm.202000942",
     "firstOrCoFirst": false,
     "topic": "Bioresorbable Systems",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "bioresorbable-temperature-sensors",
+    "volume": "9",
+    "issue": "16",
+    "articleNumber": "e2000942"
   },
   {
     "number": 9,
@@ -384,7 +520,10 @@
     "doi": "10.1016/j.colcom.2020.100284",
     "firstOrCoFirst": true,
     "topic": "Soft Matter & Hydrogels",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "coffee-ring-suppression",
+    "volume": "37",
+    "articleNumber": "100284"
   },
   {
     "number": 8,
@@ -396,7 +535,11 @@
     "doi": "10.1002/adfm.201910718",
     "firstOrCoFirst": true,
     "topic": "Bioresorbable Systems",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "intracranial-multisensors",
+    "volume": "30",
+    "issue": "17",
+    "articleNumber": "1910718"
   },
   {
     "number": 7,
@@ -408,7 +551,11 @@
     "doi": "10.1002/adma.201902739",
     "firstOrCoFirst": false,
     "topic": "Bioresorbable Systems",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "transient-leds",
+    "volume": "31",
+    "issue": "42",
+    "articleNumber": "e1902739"
   },
   {
     "number": 6,
@@ -420,7 +567,11 @@
     "doi": "10.1038/s41551-019-0435-y",
     "firstOrCoFirst": false,
     "topic": "Photonics & Nanofabrication",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "bioresorbable-photonic-devices",
+    "volume": "3",
+    "issue": "8",
+    "pages": "644-654"
   },
   {
     "number": 5,
@@ -432,7 +583,11 @@
     "doi": "10.1021/acsnano.8b04513",
     "firstOrCoFirst": false,
     "topic": "Bioresorbable Systems",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "semiconductor-nanomembrane-cytotoxicity",
+    "volume": "12",
+    "issue": "10",
+    "pages": "9721-9732"
   },
   {
     "number": 4,
@@ -444,7 +599,11 @@
     "doi": "10.1002/adma.201801584",
     "firstOrCoFirst": false,
     "topic": "Photonics & Nanofabrication",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "transient-silicon-waveguides",
+    "volume": "30",
+    "issue": "32",
+    "articleNumber": "e1801584"
   },
   {
     "number": 3,
@@ -456,7 +615,11 @@
     "doi": "10.1002/adfm.201801380",
     "firstOrCoFirst": false,
     "topic": "Bioelectronics",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "fingernail-thermal-sensors",
+    "volume": "28",
+    "issue": "30",
+    "articleNumber": "1801380"
   },
   {
     "number": 2,
@@ -468,7 +631,11 @@
     "doi": "10.1126/science.aah6362",
     "firstOrCoFirst": false,
     "topic": "Soft Matter & Hydrogels",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "tough-wet-adhesives",
+    "volume": "357",
+    "issue": "6349",
+    "pages": "378-381"
   },
   {
     "number": 1,
@@ -480,6 +647,9 @@
     "doi": "10.1016/j.eml.2017.07.002",
     "firstOrCoFirst": false,
     "topic": "Soft Matter & Hydrogels",
-    "publicationType": "journal"
+    "publicationType": "journal",
+    "slug": "tough-hydrogel-fatigue",
+    "volume": "15",
+    "pages": "91-96"
   }
 ]
