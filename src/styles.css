@@ -610,6 +610,12 @@ textarea:focus-visible {
   height: 100%;
   object-fit: cover;
   object-position: 50% 34%;
+  transition: transform 0.45s var(--ease-editorial);
+}
+
+.hero-plate-frame:hover .hero-plate-img,
+.hero-plate-frame:active .hero-plate-img {
+  transform: scale(1.03);
 }
 
 .hero-plate-caption {
@@ -1105,6 +1111,12 @@ textarea:focus-visible {
   height: 100%;
   object-fit: cover;
   object-position: center 15%;
+  transition: transform 0.45s var(--ease-editorial);
+}
+
+.pi-portrait-frame:hover .pi-portrait,
+.pi-portrait-frame:active .pi-portrait {
+  transform: scale(1.03);
 }
 
 .pi-heading {
@@ -1255,6 +1267,11 @@ textarea:focus-visible {
 /* White-background ID portraits blend seamlessly onto warm linen tint */
 .person-photo--white-bg {
   mix-blend-mode: multiply;
+}
+
+.person-editorial:hover .person-photo,
+.person-editorial:active .person-photo {
+  transform: scale(1.03);
 }
 
 /* Dignified warm-linen architectural bookplate for members without portraits */
@@ -2056,7 +2073,7 @@ textarea:focus-visible {
 }
 
 .album-trigger.chronicle-single-trigger:hover img {
-  transform: none;
+  transform: scale(1.03);
 }
 
 .gallery-index {
@@ -2906,8 +2923,15 @@ dialog.lightbox::backdrop {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
   }
+  .hero-plate-frame:hover .hero-plate-img,
+  .hero-plate-frame:active .hero-plate-img,
+  .pi-portrait-frame:hover .pi-portrait,
+  .pi-portrait-frame:active .pi-portrait,
+  .person-editorial:hover .person-photo,
+  .person-editorial:active .person-photo,
   .plate-item:hover .plate-stage img,
   .album-trigger:hover img,
+  .album-trigger.chronicle-single-trigger:hover img,
   .pub-cover-aside:hover img,
   .plate-ext-cue,
   .album-zoom-cue,
